@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T03:07:07.798Z",
+  "updated": "2026-11-30T20:02:29.095Z",
   "sources": [
     {
       "id": "wamnet",
@@ -10,7 +10,7 @@
       "url": "https://www.wam.go.jp/gyoseiShiryou/new_rss",
       "type": "rss",
       "count": 200,
-      "added": 1,
+      "added": 0,
       "ok": true
     },
     {
@@ -21,8 +21,8 @@
       "bureau": null,
       "url": "https://www.mhlw.go.jp/stf/news.rdf",
       "type": "rss",
-      "count": 123,
-      "added": 3,
+      "count": 130,
+      "added": 6,
       "ok": true
     },
     {
@@ -117,7 +117,7 @@
       "bureau": "東北",
       "url": "https://kouseikyoku.mhlw.go.jp/tohoku/news/news.xml",
       "type": "rss",
-      "count": 2,
+      "count": 3,
       "added": 0,
       "ok": true
     },
@@ -165,8 +165,8 @@
       "bureau": "四国",
       "url": "https://kouseikyoku.mhlw.go.jp/shikoku/news/news.xml",
       "type": "rss",
-      "count": 4,
-      "added": 0,
+      "count": 5,
+      "added": 1,
       "ok": true
     },
     {
@@ -189,8 +189,8 @@
       "bureau": null,
       "url": "https://www.fukushi.metro.tokyo.lg.jp/index.html/-/asset_publisher/uvrx/rss",
       "type": "rss",
-      "count": 19,
-      "added": 0,
+      "count": 20,
+      "added": 1,
       "ok": true
     },
     {
@@ -225,8 +225,8 @@
       "bureau": null,
       "url": "https://www.pref.aichi.jp/rss/10/list1.xml",
       "type": "rss",
-      "count": 1,
-      "added": 0,
+      "count": 4,
+      "added": 1,
       "ok": true
     },
     {
@@ -237,7 +237,7 @@
       "bureau": null,
       "url": "https://www.pref.fukuoka.lg.jp/rss/10/life3.xml",
       "type": "rss",
-      "count": 35,
+      "count": 34,
       "added": 0,
       "ok": true
     },
@@ -249,7 +249,7 @@
       "bureau": null,
       "url": "https://www.pref.hokkaido.lg.jp/news/oshirase/rss.xml",
       "type": "rss",
-      "count": 3,
+      "count": 2,
       "added": 0,
       "ok": true
     },
@@ -262,7 +262,7 @@
       "url": "https://www.pref.chiba.lg.jp/koufuku/shinchaku.xml",
       "type": "rss",
       "count": 7,
-      "added": 2,
+      "added": 1,
       "ok": true
     },
     {
@@ -297,9 +297,10 @@
       "bureau": null,
       "url": "https://www.careplan-renkei-support.jp/info/index.html",
       "type": "page-list",
-      "count": 37,
-      "added": 1,
-      "ok": true
+      "count": 0,
+      "added": 0,
+      "ok": false,
+      "error": "HTTP 404"
     },
     {
       "id": "mhlw-koyou-josei",
@@ -321,7 +322,7 @@
       "bureau": null,
       "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/zigyonushi/shienjigyou/03.html",
       "type": "page-list",
-      "count": 1,
+      "count": 0,
       "added": 0,
       "ok": true
     },
@@ -438,6 +439,128 @@
       "firstSeen": "2026-11-30"
     },
     {
+      "title": "上野厚生労働大臣 閣議後記者会見のお知らせ",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77736.html",
+      "date": "2026-11-30",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "title": "第216回労働政策審議会労働条件分科会（資料）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77700.html",
+      "date": "2026-11-30",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "title": "第153回脳死下での臓器提供事例に係る検証会議を開催します",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77654.html",
+      "date": "2026-11-30",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "title": "医療施設動態調査（令和8(2026)年9月末概数）",
+      "link": "https://www.mhlw.go.jp/toukei/saikin/hw/iryosd/m26/is2609.html",
+      "date": "2026-11-30",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "title": "第187回医学的検証作業グループ",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77487.html",
+      "date": "2026-11-30",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "title": "令和8年度地域づくり加速化事業ブロック別研修を開催します。",
+      "link": "https://kouseikyoku.mhlw.go.jp/shikoku/chiiki_houkatsu/kasokukaburokkubetsu_00004.html",
+      "date": "2026-11-30",
+      "desc": "",
+      "source": "四国厚生支局",
+      "sourceId": "kk-shikoku",
+      "region": "厚生局",
+      "pref": null,
+      "bureau": "四国",
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "title": "【実績報告書提出について】令和8年度愛知県協働化・大規模化等による職場環境改善事業費補助金について",
+      "link": "https://www.pref.aichi.jp/soshiki/korei/kyoudouka-daikibokajiseki.html",
+      "date": "2026-11-30",
+      "desc": "",
+      "source": "愛知県",
+      "sourceId": "aichi",
+      "region": "県",
+      "pref": "愛知県",
+      "bureau": null,
+      "tags": [],
+      "systems": [
+        "補助金"
+      ],
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "title": "千葉県福祉ふれあいプラザ指定管理者管理運営状況評価（令和7年度）",
+      "link": "https://www.pref.chiba.lg.jp/koufuku/shiteikanri/furepla/r8-hyouka.html",
+      "date": "",
+      "desc": "",
+      "source": "千葉県 高齢者福祉課",
+      "sourceId": "chiba-koufuku",
+      "region": "県",
+      "pref": "千葉県",
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-11-30"
+    },
+    {
       "title": "介護保険最新情報Vol.1554（PDF：148KB）",
       "link": "https://www.wam.go.jp/gyoseiShiryou-files/documents/2026/1130095558283/ksvol.1554.pdf?from=rss",
       "date": "2026-11-29",
@@ -453,6 +576,20 @@
       "systems": [
         "介護"
       ],
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "title": "福祉職との「グッとエピソード」大賞エピソードの決定及び再現ドラマの公開について",
+      "link": "https://www.fukushi.metro.tokyo.lg.jp/information/press/2026/11/113010",
+      "date": "2026-11-29",
+      "desc": "東京都福祉局の11月26日 第50回東京都認知症施策推進会議の開催について(11月)です。",
+      "source": "東京都福祉局 報道発表",
+      "sourceId": "tokyo",
+      "region": "県",
+      "pref": "東京都",
+      "bureau": null,
+      "tags": [],
+      "systems": [],
       "firstSeen": "2026-11-30"
     },
     {
@@ -712,6 +849,20 @@
       "desc": "",
       "source": "ケアプランデータ連携システム お知らせ",
       "sourceId": "careplan",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "title": "令和８年度第２回社会復帰促進等事業に関する検討会（開催案内）",
+      "link": "https://www.mhlw.go.jp/stf/shingi2_00105.html",
+      "date": "2026-11-27",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
       "region": "国",
       "pref": null,
       "bureau": null,
