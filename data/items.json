@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T20:02:29.095Z",
+  "updated": "2026-12-01T10:21:30.474Z",
   "sources": [
     {
       "id": "wamnet",
@@ -10,7 +10,7 @@
       "url": "https://www.wam.go.jp/gyoseiShiryou/new_rss",
       "type": "rss",
       "count": 200,
-      "added": 0,
+      "added": 3,
       "ok": true
     },
     {
@@ -21,8 +21,8 @@
       "bureau": null,
       "url": "https://www.mhlw.go.jp/stf/news.rdf",
       "type": "rss",
-      "count": 130,
-      "added": 6,
+      "count": 132,
+      "added": 9,
       "ok": true
     },
     {
@@ -45,8 +45,8 @@
       "bureau": null,
       "url": "https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
       "type": "rss",
-      "count": 6,
-      "added": 0,
+      "count": 5,
+      "added": 4,
       "ok": true
     },
     {
@@ -106,7 +106,7 @@
       "url": "https://kouseikyoku.mhlw.go.jp/hokkaido/news/news.xml",
       "type": "rss",
       "count": 5,
-      "added": 0,
+      "added": 1,
       "ok": true
     },
     {
@@ -166,7 +166,7 @@
       "url": "https://kouseikyoku.mhlw.go.jp/shikoku/news/news.xml",
       "type": "rss",
       "count": 5,
-      "added": 1,
+      "added": 0,
       "ok": true
     },
     {
@@ -190,7 +190,7 @@
       "url": "https://www.fukushi.metro.tokyo.lg.jp/index.html/-/asset_publisher/uvrx/rss",
       "type": "rss",
       "count": 20,
-      "added": 1,
+      "added": 0,
       "ok": true
     },
     {
@@ -213,8 +213,8 @@
       "bureau": null,
       "url": "https://www.pref.osaka.lg.jp/shinchaku/shinchaku.xml",
       "type": "rss",
-      "count": 4,
-      "added": 0,
+      "count": 5,
+      "added": 1,
       "ok": true
     },
     {
@@ -225,8 +225,8 @@
       "bureau": null,
       "url": "https://www.pref.aichi.jp/rss/10/list1.xml",
       "type": "rss",
-      "count": 4,
-      "added": 1,
+      "count": 5,
+      "added": 0,
       "ok": true
     },
     {
@@ -238,7 +238,7 @@
       "url": "https://www.pref.fukuoka.lg.jp/rss/10/life3.xml",
       "type": "rss",
       "count": 34,
-      "added": 0,
+      "added": 1,
       "ok": true
     },
     {
@@ -249,7 +249,7 @@
       "bureau": null,
       "url": "https://www.pref.hokkaido.lg.jp/news/oshirase/rss.xml",
       "type": "rss",
-      "count": 2,
+      "count": 1,
       "added": 0,
       "ok": true
     },
@@ -262,7 +262,7 @@
       "url": "https://www.pref.chiba.lg.jp/koufuku/shinchaku.xml",
       "type": "rss",
       "count": 7,
-      "added": 1,
+      "added": 0,
       "ok": true
     },
     {
@@ -274,7 +274,7 @@
       "url": "https://www.pref.chiba.lg.jp/homepage/shinchaku/shinchaku.xml",
       "type": "rss",
       "count": 3,
-      "added": 0,
+      "added": 1,
       "ok": true
     },
     {
@@ -286,7 +286,7 @@
       "url": "https://www.cfa.go.jp/news",
       "type": "page-list",
       "count": 10,
-      "added": 0,
+      "added": 4,
       "ok": true
     },
     {
@@ -364,6 +364,210 @@
     }
   ],
   "items": [
+    {
+      "title": "第223回社会保障審議会医療保険部会（ペーパーレス）の開催について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77713.html",
+      "date": "2026-12-01",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "訪問看護"
+      ],
+      "systems": [
+        "医療"
+      ],
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "title": "第11回労働政策審議会労働条件分科会「組織再編に伴う労働関係の調整に関する部会」(開催案内)",
+      "link": "https://www.mhlw.go.jp/stf/shinngi_00024.html",
+      "date": "2026-12-01",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "title": "第24回年金広報検討会",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77316.html",
+      "date": "2026-12-01",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "title": "第２タスクフォース第１回 資料",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77745.html",
+      "date": "2026-12-01",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "title": "第10回労働政策審議会職業安定分科会地方連携部会 議事録",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77746.html",
+      "date": "2026-12-01",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "title": "採用情報（任期付職員（政策統括官付参事官付保健統計室主査）募集情報）",
+      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-seisakutoukatsukanhokentoukeishitsusyusa.html",
+      "date": "2026-12-01",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "title": "令和8年度大阪府障がい者差別解消研修会の開催について",
+      "link": "https://www.pref.osaka.lg.jp/hodo/fumin/o090050/prs_51027.html",
+      "date": "2026-12-01",
+      "desc": "",
+      "source": "大阪府",
+      "sourceId": "osaka",
+      "region": "県",
+      "pref": "大阪府",
+      "bureau": null,
+      "tags": [
+        "障害福祉"
+      ],
+      "systems": [],
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "title": "南筑後保健福祉環境事務所管内の相談窓口一覧",
+      "link": "https://www.pref.fukuoka.lg.jp/contents/minami-seishinhoken-soudan.html",
+      "date": "2026-12-01",
+      "desc": "",
+      "source": "福岡県（健康・福祉・子育て）",
+      "sourceId": "fukuoka",
+      "region": "県",
+      "pref": "福岡県",
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "title": "「令和8年度依存症関連問題講演会」の開催について",
+      "link": "https://www.pref.chiba.lg.jp/shoufuku/press/2026/r8izonkouenhoudou.html",
+      "date": "",
+      "desc": "",
+      "source": "千葉県",
+      "sourceId": "chiba",
+      "region": "県",
+      "pref": "千葉県",
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "title": "中司大臣記者会見（令和8年12月1日）",
+      "link": "https://www.cfa.go.jp/speech/9423047c",
+      "date": "2026-12-01",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "title": "令和8年度次世代育成支援対策施設整備交付金の内示について （第4次）",
+      "link": "https://www.cfa.go.jp/press/24a26d83-a865-4ec7-923a-43cd89a66344",
+      "date": "2026-12-01",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [
+        "補助金"
+      ],
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "title": "令和8年度就学前教育・保育施設整備交付金の内示について （第4次）",
+      "link": "https://www.cfa.go.jp/press/df2ab08f-c62d-4cad-ba8a-41ee81e0fbbc",
+      "date": "2026-12-01",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [
+        "補助金"
+      ],
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "title": "令和8年度子ども・子育て支援施設整備交付金の内示について（第4次）",
+      "link": "https://www.cfa.go.jp/press/44e2a47b-c2a3-48ee-9477-fa8886a9b2bc",
+      "date": "2026-12-01",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [
+        "補助金"
+      ],
+      "firstSeen": "2026-12-01"
+    },
     {
       "title": "令和８年度「わたしと年金」エッセイの受賞者を決定しました",
       "link": "https://www.mhlw.go.jp/stf/newpage_261130_00001.html",
@@ -561,6 +765,143 @@
       "firstSeen": "2026-11-30"
     },
     {
+      "title": "中央社会保険医療協議会の開催について（令和8年12月2日開催予定）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23106&ct=070010030&from=rss",
+      "date": "2026-11-30",
+      "desc": "●傍聴等について （中央社会保険医療協議会動画チャンネルにて実施）において、下記の題名にて開催日時より配信予定となってお...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [
+        "医療",
+        "労務"
+      ],
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "title": "第161回 社会保障審議会 障害者部会（令和8年11月30日開催）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23108&ct=010010090&from=rss",
+      "date": "2026-11-30",
+      "desc": "●主な議題（１）障害保健福祉施策の動向について（２）その他※詳細は以下のリンクからご参照ください。（会議資料）：社会保障...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "障害福祉"
+      ],
+      "systems": [],
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "title": "第16回 精神保健医療福祉の今後の施策推進に関する検討会（令和8年12月7日開催予定）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23107&ct=070010010&from=rss",
+      "date": "2026-11-30",
+      "desc": "●主な議題（１）非自発的入院に関するヒアリングについて（２）その他●傍聴申込み令和８年月日（金）正午必着なお、にて会議の...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "title": "一般職業紹介状況(令和8年10月分)について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77601.html",
+      "date": "2026-11-30",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "title": "第214回労働政策審議会労働条件分科会 議事録（2026年10月30日）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77705.html",
+      "date": "2026-11-30",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "title": "植物防疫法施行規則の一部を改正する省令案（台湾産マンゴウの生果実及びベトナム産ザーサイン種ポメロの生果実の輸入解禁関係）等についての意見・情報の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004449&Mode=0",
+      "date": "2026-11-30",
+      "desc": "案の公示日：2026/12/01受付締切日時：2026/12/30 23:59カテゴリー：農業問合せ先（所管省庁・部局名等）：農林水産省消費・安全局植物防疫課 電話：03-3502-8111（内線4565）",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "title": "都市再生緊急整備地域に関する意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=095260970&Mode=0",
+      "date": "2026-11-30",
+      "desc": "案の公示日：2026/12/01受付締切日時：2026/12/14 23:59カテゴリー：地方分権改革等問合せ先（所管省庁・部局名等）：内閣府地方創生推進事務局 都市再生担当 TEL: 03-6206-6174（直通）",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "title": "「民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律の施行に伴う関係政令の整備に関する政令案」に関する意見募集",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=300080360&Mode=0",
+      "date": "2026-11-30",
+      "desc": "案の公示日：2026/12/01受付締切日時：2027/01/04 23:59カテゴリー：民事問合せ先（所管省庁・部局名等）：法務省民事局参事官室 ＴＥＬ：０３－３５８０－４１１１（内線５９６７）",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "title": "保険医療機関・保険薬局の指定等に関する申請・届出",
+      "link": "https://kouseikyoku.mhlw.go.jp/hokkaido/shinsei/shido_kansa/hoken_shitei/index.html",
+      "date": "2026-11-30",
+      "desc": "",
+      "source": "北海道厚生局",
+      "sourceId": "kk-hokkaido",
+      "region": "厚生局",
+      "pref": null,
+      "bureau": "北海道",
+      "tags": [
+        "訪問看護"
+      ],
+      "systems": [
+        "医療"
+      ],
+      "firstSeen": "2026-12-01"
+    },
+    {
       "title": "介護保険最新情報Vol.1554（PDF：148KB）",
       "link": "https://www.wam.go.jp/gyoseiShiryou-files/documents/2026/1130095558283/ksvol.1554.pdf?from=rss",
       "date": "2026-11-29",
@@ -591,6 +932,22 @@
       "tags": [],
       "systems": [],
       "firstSeen": "2026-11-30"
+    },
+    {
+      "title": "国民年金システムに関して厚生労働大臣が定める機能要件の標準の細目並びに実装区分及び適合基準日並びに帳票要件の標準の細目並びに実装区分及び適合基準日その他書面の出力に際し必要な事項の一部を改正する件（案）等に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260279&Mode=0",
+      "date": "2026-11-29",
+      "desc": "案の公示日：2026/11/30受付締切日時：2026/12/14 23:59カテゴリー：社会保険問合せ先（所管省庁・部局名等）：厚生労働省年金局事業管理課法令係",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-01"
     },
     {
       "title": "「第20回薬局・薬剤師の機能強化等に関する検討会」の開催について",
@@ -1922,6 +2279,20 @@
         "労務"
       ],
       "firstSeen": "2026-11-26"
+    },
+    {
+      "title": "産業競争力強化法に基づく「事業再編計画」の認定について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77620.html",
+      "date": "2026-11-24",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-01"
     },
     {
       "title": "「令和8年度（第29回）千葉県介護支援専門員実務研修受講試験」の結果について",
