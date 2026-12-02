@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T10:21:30.474Z",
+  "updated": "2026-12-02T04:10:16.218Z",
   "sources": [
     {
       "id": "wamnet",
@@ -10,7 +10,7 @@
       "url": "https://www.wam.go.jp/gyoseiShiryou/new_rss",
       "type": "rss",
       "count": 200,
-      "added": 3,
+      "added": 6,
       "ok": true
     },
     {
@@ -21,8 +21,8 @@
       "bureau": null,
       "url": "https://www.mhlw.go.jp/stf/news.rdf",
       "type": "rss",
-      "count": 132,
-      "added": 9,
+      "count": 131,
+      "added": 7,
       "ok": true
     },
     {
@@ -45,8 +45,8 @@
       "bureau": null,
       "url": "https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
       "type": "rss",
-      "count": 5,
-      "added": 4,
+      "count": 6,
+      "added": 1,
       "ok": true
     },
     {
@@ -106,7 +106,7 @@
       "url": "https://kouseikyoku.mhlw.go.jp/hokkaido/news/news.xml",
       "type": "rss",
       "count": 5,
-      "added": 1,
+      "added": 0,
       "ok": true
     },
     {
@@ -189,8 +189,8 @@
       "bureau": null,
       "url": "https://www.fukushi.metro.tokyo.lg.jp/index.html/-/asset_publisher/uvrx/rss",
       "type": "rss",
-      "count": 20,
-      "added": 0,
+      "count": 21,
+      "added": 1,
       "ok": true
     },
     {
@@ -214,7 +214,7 @@
       "url": "https://www.pref.osaka.lg.jp/shinchaku/shinchaku.xml",
       "type": "rss",
       "count": 5,
-      "added": 1,
+      "added": 0,
       "ok": true
     },
     {
@@ -237,8 +237,8 @@
       "bureau": null,
       "url": "https://www.pref.fukuoka.lg.jp/rss/10/life3.xml",
       "type": "rss",
-      "count": 34,
-      "added": 1,
+      "count": 33,
+      "added": 0,
       "ok": true
     },
     {
@@ -249,8 +249,8 @@
       "bureau": null,
       "url": "https://www.pref.hokkaido.lg.jp/news/oshirase/rss.xml",
       "type": "rss",
-      "count": 1,
-      "added": 0,
+      "count": 2,
+      "added": 1,
       "ok": true
     },
     {
@@ -274,7 +274,7 @@
       "url": "https://www.pref.chiba.lg.jp/homepage/shinchaku/shinchaku.xml",
       "type": "rss",
       "count": 3,
-      "added": 1,
+      "added": 0,
       "ok": true
     },
     {
@@ -286,7 +286,7 @@
       "url": "https://www.cfa.go.jp/news",
       "type": "page-list",
       "count": 10,
-      "added": 4,
+      "added": 0,
       "ok": true
     },
     {
@@ -364,6 +364,114 @@
     }
   ],
   "items": [
+    {
+      "title": "調査対象の皆様へ（中高年者縦断調査について）",
+      "link": "https://www.mhlw.go.jp/toukei/saikin/hw/judan/taishousha/tn_00.html",
+      "date": "2026-12-02",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "title": "人事労務マガジン定例第194号 年次有給休暇を取得しやすい職場づくりに取り組みましょう 他",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77735.html",
+      "date": "2026-12-02",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "title": "採用情報（任期付職員（災害等危機管理対策室主査）募集情報）",
+      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-saigaitoukikikanritaisakushitsusyusa.html",
+      "date": "2026-12-02",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "title": "採用情報（任期付職員（健康危機管理対策推進専門官又は主査）募集情報）",
+      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-kenkoukikikanritaisakusuishinsenmonkan.html",
+      "date": "2026-12-02",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "title": "被保護者調査（令和８年９月分概数）",
+      "link": "https://www.mhlw.go.jp/toukei/saikin/hw/hihogosya/m2026/09.html",
+      "date": "2026-12-02",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "title": "令和８(2026)年 雇用動向調査(下半期) にご協力をお願いします",
+      "link": "https://www.mhlw.go.jp/toukei/oshirase/261202-01.html",
+      "date": "2026-12-02",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "title": "【Ｒ９事前協議（当初）】保健衛生施設等施設・設備整備費国庫補助金（精神科病院、精神科デイ・ケア施設、精神科救急車）について",
+      "link": "https://www.pref.hokkaido.lg.jp/hf/shf/seishin/264418.html",
+      "date": "2026-12-02",
+      "desc": "",
+      "source": "北海道（保健福祉部）",
+      "sourceId": "hokkaido",
+      "region": "県",
+      "pref": "北海道",
+      "bureau": null,
+      "tags": [],
+      "systems": [
+        "補助金"
+      ],
+      "firstSeen": "2026-12-02"
+    },
     {
       "title": "第223回社会保障審議会医療保険部会（ペーパーレス）の開催について",
       "link": "https://www.mhlw.go.jp/stf/newpage_77713.html",
@@ -567,6 +675,96 @@
         "補助金"
       ],
       "firstSeen": "2026-12-01"
+    },
+    {
+      "title": "第90回 障害者政策委員会（令和8年12月11日開催予定）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23109&ct=070010040&from=rss",
+      "date": "2026-12-01",
+      "desc": "○主な議題令和７年度障害者基本計画（第５次）の実施状況について※今回のフォローアップ対象Ⅲ 各分野における障害者施策の基...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "title": "第27回 成年後見制度利用促進専門家会議（令和8年12月1日開催）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23114&ct=100100170&from=rss",
+      "date": "2026-12-01",
+      "desc": "●主な議題（１）次期基本計画（素案）に係る意見交換※詳細は以下のリンクからご参照ください。（会議資料）：第回成年後見制度...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "title": "第223回 社会保障審議会 医療保険部会の開催について（令和8年12月3日開催予定）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23113&ct=070010030&from=rss",
+      "date": "2026-12-01",
+      "desc": "●主な議題医療保険制度改革について後期高齢者保険料について※詳細は以下のリンクからご参照ください。第回社会保障審議会医療...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [
+        "医療"
+      ],
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "title": "麻しん最新情報（令和8年12月1日更新）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23112&ct=030100110&from=rss",
+      "date": "2026-12-01",
+      "desc": "●概略麻しんの発生動向に関する速報グラフ等を掲載しています。（国立感染症研究所感染症疫学センターホームページより）●関連...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "title": "介護保険最新情報Vol.1555（PDF：203KB）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou-files/documents/2026/1202100956772/ksvol.1555.pdf?from=rss",
+      "date": "2026-12-01",
+      "desc": "...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "訪問介護"
+      ],
+      "systems": [
+        "介護"
+      ],
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "title": "風しん最新情報（令和8年12月1日更新）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23110&ct=030100130&from=rss",
+      "date": "2026-12-01",
+      "desc": "●概略風しんの発生動向に関する速報グラフ等を掲載しています。（国立感染症研究所感染症疫学センターホームページより）●関連...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-02"
     },
     {
       "title": "令和８年度「わたしと年金」エッセイの受賞者を決定しました",
@@ -900,6 +1098,52 @@
         "医療"
       ],
       "firstSeen": "2026-12-01"
+    },
+    {
+      "title": "医道審議会医師分科会医師国家試験等改善検討部会",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77603.html",
+      "date": "2026-11-30",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "title": "「船員手帳に関する政令の一部を改正する政令案」に関する意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261037&Mode=0",
+      "date": "2026-11-30",
+      "desc": "案の公示日：2026/12/01受付締切日時：2026/12/31 12:00カテゴリー：海運問合せ先（所管省庁・部局名等）：国土交通省海事局船員政策課",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "title": "指定障害児通所支援事業者の行政処分について",
+      "link": "https://www.fukushi.metro.tokyo.lg.jp/information/press/2026/12/120104",
+      "date": "2026-11-30",
+      "desc": "東京都福祉局の12月1日 指定障害児通所支援事業者の行政処分について(12月)です。",
+      "source": "東京都福祉局 報道発表",
+      "sourceId": "tokyo",
+      "region": "県",
+      "pref": "東京都",
+      "bureau": null,
+      "tags": [
+        "障害児通所"
+      ],
+      "systems": [
+        "障害"
+      ],
+      "firstSeen": "2026-12-02"
     },
     {
       "title": "介護保険最新情報Vol.1554（PDF：148KB）",
