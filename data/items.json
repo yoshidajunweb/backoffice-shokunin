@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T08:49:04.571Z",
+  "updated": "2026-12-03T21:18:51.478Z",
   "sources": [
     {
       "id": "wamnet",
@@ -10,7 +10,7 @@
       "url": "https://www.wam.go.jp/gyoseiShiryou/new_rss",
       "type": "rss",
       "count": 200,
-      "added": 8,
+      "added": 0,
       "ok": true
     },
     {
@@ -21,8 +21,8 @@
       "bureau": null,
       "url": "https://www.mhlw.go.jp/stf/news.rdf",
       "type": "rss",
-      "count": 137,
-      "added": 3,
+      "count": 124,
+      "added": 4,
       "ok": true
     },
     {
@@ -46,7 +46,7 @@
       "url": "https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
       "type": "rss",
       "count": 6,
-      "added": 1,
+      "added": 0,
       "ok": true
     },
     {
@@ -226,7 +226,7 @@
       "url": "https://www.pref.aichi.jp/rss/10/list1.xml",
       "type": "rss",
       "count": 5,
-      "added": 1,
+      "added": 0,
       "ok": true
     },
     {
@@ -238,7 +238,7 @@
       "url": "https://www.pref.fukuoka.lg.jp/rss/10/life3.xml",
       "type": "rss",
       "count": 34,
-      "added": 1,
+      "added": 0,
       "ok": true
     },
     {
@@ -286,7 +286,7 @@
       "url": "https://www.cfa.go.jp/news",
       "type": "page-list",
       "count": 10,
-      "added": 1,
+      "added": 0,
       "ok": true
     },
     {
@@ -432,6 +432,40 @@
       "bureau": null,
       "tags": [],
       "systems": [],
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "title": "2026年11月９日 第138回社会保障審議会介護保険部会 議事録",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77804.html",
+      "date": "2026-12-03",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [
+        "介護"
+      ],
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "title": "上野厚生労働大臣 閣議後記者会見のお知らせ",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77826.html",
+      "date": "2026-12-03",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
       "firstSeen": "2026-12-03"
     },
     {
@@ -1253,6 +1287,20 @@
       "desc": "案の公示日：2026/12/02受付締切日時：2026/12/31 23:59カテゴリー：国民生活の安全・安心の確保問合せ先（所管省庁・部局名等）：【本件連絡先】 内閣府食品安全委員会事務局 評価第一課農薬評価室 塩澤、鈴木 電話：03(6234)1187又は1165",
       "source": "e-Gov パブコメ",
       "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "title": "令和８年度第３回医道審議会医師分科会医師専門研修部会",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77757.html",
+      "date": "2026-12-01",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
       "region": "国",
       "pref": null,
       "bureau": null,
@@ -3045,6 +3093,20 @@
       "tags": [],
       "systems": [],
       "firstSeen": "2026-12-01"
+    },
+    {
+      "title": "健康・医療・介護情報利活用検討会 医療等情報利活用ワーキンググループ 第２回歯科情報に関する技術作業班の開催案内",
+      "link": "https://www.mhlw.go.jp/stf/shingi/0001210262_00105.html",
+      "date": "2026-11-24",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-03"
     },
     {
       "title": "「令和8年度（第29回）千葉県介護支援専門員実務研修受講試験」の結果について",
