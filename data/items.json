@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T03:18:12.635Z",
+  "updated": "2026-12-05T16:13:18.601Z",
   "sources": [
     {
       "id": "wamnet",
@@ -46,7 +46,7 @@
       "url": "https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
       "type": "rss",
       "count": 13,
-      "added": 7,
+      "added": 0,
       "ok": true
     },
     {
