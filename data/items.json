@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T16:13:18.601Z",
+  "updated": "2026-12-06T02:56:22.665Z",
   "sources": [
     {
       "id": "wamnet",
@@ -237,7 +237,7 @@
       "bureau": null,
       "url": "https://www.pref.fukuoka.lg.jp/rss/10/life3.xml",
       "type": "rss",
-      "count": 33,
+      "count": 32,
       "added": 0,
       "ok": true
     },
@@ -322,7 +322,7 @@
       "bureau": null,
       "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/zigyonushi/shienjigyou/03.html",
       "type": "page-list",
-      "count": 0,
+      "count": 1,
       "added": 0,
       "ok": true
     },
