@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T02:56:22.665Z",
+  "updated": "2026-12-06T16:13:37.371Z",
   "sources": [
     {
       "id": "wamnet",
@@ -45,9 +45,10 @@
       "bureau": null,
       "url": "https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
       "type": "rss",
-      "count": 13,
+      "count": 0,
       "added": 0,
-      "ok": true
+      "ok": false,
+      "error": "HTTP 403"
     },
     {
       "id": "kanto",
@@ -297,10 +298,9 @@
       "bureau": null,
       "url": "https://www.careplan-renkei-support.jp/info/index.html",
       "type": "page-list",
-      "count": 0,
-      "added": 0,
-      "ok": false,
-      "error": "HTTP 404"
+      "count": 38,
+      "added": 1,
+      "ok": true
     },
     {
       "id": "mhlw-koyou-josei",
@@ -322,7 +322,7 @@
       "bureau": null,
       "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/zigyonushi/shienjigyou/03.html",
       "type": "page-list",
-      "count": 1,
+      "count": 0,
       "added": 0,
       "ok": true
     },
@@ -364,6 +364,24 @@
     }
   ],
   "items": [
+    {
+      "title": "介護保険最新情報 Vol.1552 ケアプランデータ連携システムの介護保険資格確認等WEBサービスへの移行について（その2）",
+      "link": "https://www.mhlw.go.jp/content/001772420.pdf",
+      "date": "2027-01-13",
+      "desc": "",
+      "source": "ケアプランデータ連携システム お知らせ",
+      "sourceId": "careplan",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "訪問介護"
+      ],
+      "systems": [
+        "介護"
+      ],
+      "firstSeen": "2026-12-06"
+    },
     {
       "title": "採用情報（任期付職員（健康危機管理対策推進専門官）募集情報の取消し）",
       "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-torikeshi-kenkoukikikanritaisakusuishinsenmonkan.html",
