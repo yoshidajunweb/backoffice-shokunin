@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T16:13:37.371Z",
+  "updated": "2026-12-07T02:58:57.868Z",
   "sources": [
     {
       "id": "wamnet",
@@ -10,7 +10,7 @@
       "url": "https://www.wam.go.jp/gyoseiShiryou/new_rss",
       "type": "rss",
       "count": 200,
-      "added": 0,
+      "added": 7,
       "ok": true
     },
     {
@@ -21,8 +21,8 @@
       "bureau": null,
       "url": "https://www.mhlw.go.jp/stf/news.rdf",
       "type": "rss",
-      "count": 135,
-      "added": 0,
+      "count": 126,
+      "added": 6,
       "ok": true
     },
     {
@@ -45,10 +45,9 @@
       "bureau": null,
       "url": "https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
       "type": "rss",
-      "count": 0,
-      "added": 0,
-      "ok": false,
-      "error": "HTTP 403"
+      "count": 13,
+      "added": 3,
+      "ok": true
     },
     {
       "id": "kanto",
@@ -250,8 +249,8 @@
       "bureau": null,
       "url": "https://www.pref.hokkaido.lg.jp/news/oshirase/rss.xml",
       "type": "rss",
-      "count": 2,
-      "added": 0,
+      "count": 3,
+      "added": 1,
       "ok": true
     },
     {
@@ -298,9 +297,10 @@
       "bureau": null,
       "url": "https://www.careplan-renkei-support.jp/info/index.html",
       "type": "page-list",
-      "count": 38,
-      "added": 1,
-      "ok": true
+      "count": 0,
+      "added": 0,
+      "ok": false,
+      "error": "HTTP 404"
     },
     {
       "id": "mhlw-koyou-josei",
@@ -381,6 +381,267 @@
         "介護"
       ],
       "firstSeen": "2026-12-06"
+    },
+    {
+      "title": "第14回自殺総合対策の推進に関する有識者会議資料",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77846.html",
+      "date": "2026-12-07",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "title": "採用情報（任期付職員（ハラスメント対策官）募集情報）",
+      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-harasumentotaisakukan.html",
+      "date": "2026-12-07",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "title": "採用情報（任期付職員（サイバーセキュリティ対策専門官）募集情報）",
+      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-cybersecuritytaisakusenmonkan.html",
+      "date": "2026-12-07",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "title": "採用情報（任期付職員（サイバーセキュリティ対策指導官）募集情報）",
+      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-cybersecuritytaisakushidoukan.html",
+      "date": "2026-12-07",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "title": "採用情報（任期付職員（審理室長補佐）募集情報）",
+      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-shinrisitsuchouhosa.html",
+      "date": "2026-12-07",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "title": "第140回社会保障審議会介護保険部会の資料について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77820.html",
+      "date": "2026-12-07",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "訪問介護"
+      ],
+      "systems": [
+        "介護"
+      ],
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "title": "介護保険最新情報Vol.1558（PDF：642KB）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou-files/documents/2026/1207100342499/ksvol.1558.pdf?from=rss",
+      "date": "2026-12-06",
+      "desc": "...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "訪問介護"
+      ],
+      "systems": [
+        "介護"
+      ],
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "title": "介護保険最新情報Vol.1557（PDF：755KB）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou-files/documents/2026/1207100245342/ksvol.1557.pdf?from=rss",
+      "date": "2026-12-06",
+      "desc": "...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "訪問介護"
+      ],
+      "systems": [
+        "介護"
+      ],
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "title": "中央社会保険医療協議会の開催について（令和8年12月9日開催予定）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23128&ct=070010030&from=rss",
+      "date": "2026-12-06",
+      "desc": "●傍聴等について （中央社会保険医療協議会動画チャンネルにて実施）において、下記の題名にて開催日時より配信予定となってお...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [
+        "医療",
+        "労務"
+      ],
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "title": "インフルエンザ最新情報（令和8年12月4日更新）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23136&ct=030100310&from=rss",
+      "date": "2026-12-06",
+      "desc": "●概略国立感染症研究所が発表するインフルエンザ流行レベルマップの最新情報を掲載しています。●概略国立感染症研究所へ移動イ...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "title": "介護保険最新情報Vol.1556（PDF：2.3MB）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou-files/documents/2026/1207100124494/ksvol.1556.pdf?from=rss",
+      "date": "2026-12-06",
+      "desc": "...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "訪問介護"
+      ],
+      "systems": [
+        "介護"
+      ],
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "title": "第197回 先進医療技術審査部会（令和8年12月11日開催予定）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23130&ct=070010030&from=rss",
+      "date": "2026-12-06",
+      "desc": "●主な議題（１）試験実施計画の変更について（２）協力医療機関の追加について（３）先進医療の試験終了に伴う取下げについて（...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "title": "第36回 健康・医療・介護情報利活用検討会 医療等情報利活用ワーキンググループ（令和8年12月9日開催予定）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23129&ct=070010030&from=rss",
+      "date": "2026-12-06",
+      "desc": "●主な議題（１）電子カルテ情報共有サービスに関する検討事項について（２）令和８年度規制改革実施計画を踏まえた対応の検討に...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "title": "食品表示基準及び食品表示法第六条第八項に規定するアレルゲン、消費期限、食品を安全に摂取するために加熱を要するかどうかの別その他の食品を摂取する際の安全性に重要な影響を及ぼす事項等を定める内閣府令の一部を改正する内閣府令（案）に関する意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=235080089&Mode=0",
+      "date": "2026-12-06",
+      "desc": "案の公示日：2026/12/07受付締切日時：2027/01/12 23:59カテゴリー：国民生活の安全・安心の確保問合せ先（所管省庁・部局名等）：消費者庁食品表示課 03-3507-9138",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "title": "サプリメント食品に係る規格基準の策定等に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=235110036&Mode=0",
+      "date": "2026-12-06",
+      "desc": "案の公示日：2026/12/07受付締切日時：2027/01/12 23:59カテゴリー：国民生活の安全・安心の確保問合せ先（所管省庁・部局名等）：消費者庁 食品衛生基準審査課 電話：03-3507-9351",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "title": "「乳及び乳製品の成分規格等に関する命令の一部を改正する内閣府令（案）」に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=235110037&Mode=0",
+      "date": "2026-12-06",
+      "desc": "案の公示日：2026/12/07受付締切日時：2027/01/12 23:59カテゴリー：国民生活の安全・安心の確保問合せ先（所管省庁・部局名等）：消費者庁食品衛生基準審査課乳肉水産基準係 電話：03-3507-9351",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "title": "第10期高齢者保健福祉計画・介護保険事業支援計画（素案）に対する道民意見の募集について",
+      "link": "https://www.pref.hokkaido.lg.jp/hf/khf/275215.html",
+      "date": "2026-12-06",
+      "desc": "",
+      "source": "北海道（保健福祉部）",
+      "sourceId": "hokkaido",
+      "region": "県",
+      "pref": "北海道",
+      "bureau": null,
+      "tags": [],
+      "systems": [
+        "介護"
+      ],
+      "firstSeen": "2026-12-07"
     },
     {
       "title": "採用情報（任期付職員（健康危機管理対策推進専門官）募集情報の取消し）",
