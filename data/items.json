@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T07:23:59.010Z",
+  "updated": "2026-12-08T19:24:17.418Z",
   "sources": [
     {
       "id": "wamnet",
@@ -21,8 +21,8 @@
       "bureau": null,
       "url": "https://www.mhlw.go.jp/stf/news.rdf",
       "type": "rss",
-      "count": 149,
-      "added": 1,
+      "count": 152,
+      "added": 3,
       "ok": true
     },
     {
@@ -189,8 +189,8 @@
       "bureau": null,
       "url": "https://www.fukushi.metro.tokyo.lg.jp/index.html/-/asset_publisher/uvrx/rss",
       "type": "rss",
-      "count": 22,
-      "added": 0,
+      "count": 23,
+      "added": 1,
       "ok": true
     },
     {
@@ -286,7 +286,7 @@
       "url": "https://www.cfa.go.jp/news",
       "type": "page-list",
       "count": 10,
-      "added": 1,
+      "added": 0,
       "ok": true
     },
     {
@@ -297,10 +297,9 @@
       "bureau": null,
       "url": "https://www.careplan-renkei-support.jp/info/index.html",
       "type": "page-list",
-      "count": 0,
-      "added": 0,
-      "ok": false,
-      "error": "HTTP 404"
+      "count": 39,
+      "added": 1,
+      "ok": true
     },
     {
       "id": "mhlw-koyou-josei",
@@ -584,6 +583,66 @@
       "bureau": null,
       "tags": [],
       "systems": [],
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "title": "第６回 医療関係職種の安定的な養成・確保に関する検討会：資料",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77937.html",
+      "date": "2026-12-08",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "title": "第65回社会保障審議会生活保護基準部会 資料",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77881.html",
+      "date": "2026-12-08",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "title": "妊娠・出産・産後における診療やケアの内容等に関する検討会 議論の整理",
+      "link": "https://www.mhlw.go.jp/stf/newpage_20261208_00001.html",
+      "date": "2026-12-08",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "title": "介護情報基盤について｜厚生労働省",
+      "link": "https://www.mhlw.go.jp/stf/newpage_59231.html",
+      "date": "2026-12-08",
+      "desc": "",
+      "source": "ケアプランデータ連携システム お知らせ",
+      "sourceId": "careplan",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
       "firstSeen": "2026-12-08"
     },
     {
@@ -981,6 +1040,20 @@
       "sourceId": "mhlw",
       "region": "国",
       "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "title": "福祉の仕事 就職フォーラム",
+      "link": "https://www.fukushi.metro.tokyo.lg.jp/information/press/2026/12/120805",
+      "date": "2026-12-07",
+      "desc": "東京都福祉局の12月8日 福祉の仕事 就職フォーラム(12月)です。",
+      "source": "東京都福祉局 報道発表",
+      "sourceId": "tokyo",
+      "region": "県",
+      "pref": "東京都",
       "bureau": null,
       "tags": [],
       "systems": [],
