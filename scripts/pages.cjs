@@ -184,7 +184,7 @@ for (const it of items) {
   <span>${esc(jpDate(it.date))}</span><span>${esc(it.source)}${it.pref ? '・' + esc(it.pref) : ''}</span>
   ${sysChips(it.systems)}${tagChips(it.tabs)}
 </div>
-<p class="lead"><b>${esc(lead)}</b></p>
+<p class="lead"><b>${esc(lead)}</b></p>${it.id === 'b17a781726' ? '<p>交付決定を受けた事業者は、<strong>2026年12月25日（金）17:00</strong>までに、法人単位で取りまとめて専用Webフォームから実績報告を提出してください。</p>' : ''}
 ${it.flag ? `<div class="box act"><h2><span class="kicker">要対応</span>${esc(it.flag.summary)}</h2>
   <p>${esc(it.flag.todo)}${it.flag.deadline ? ` <span class="deadline">期限：${esc(it.flag.deadline)}</span>` : ''}</p>
   <p class="src">対象：${esc(it.flag.for.join('・'))}／${esc(it.flag.scope)}</p></div>` : ''}
