@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T06:42:49.852Z",
+  "updated": "2026-12-09T22:13:01.044Z",
   "sources": [
     {
       "id": "wamnet",
@@ -21,8 +21,8 @@
       "bureau": null,
       "url": "https://www.mhlw.go.jp/stf/news.rdf",
       "type": "rss",
-      "count": 141,
-      "added": 0,
+      "count": 142,
+      "added": 1,
       "ok": true
     },
     {
@@ -69,8 +69,8 @@
       "bureau": null,
       "url": "https://www.pref.ibaraki.jp/news.xml",
       "type": "rss",
-      "count": 2,
-      "added": 0,
+      "count": 3,
+      "added": 1,
       "ok": true
     },
     {
@@ -237,7 +237,7 @@
       "bureau": null,
       "url": "https://www.pref.fukuoka.lg.jp/rss/10/life3.xml",
       "type": "rss",
-      "count": 31,
+      "count": 30,
       "added": 0,
       "ok": true
     },
@@ -286,7 +286,7 @@
       "url": "https://www.cfa.go.jp/news",
       "type": "page-list",
       "count": 10,
-      "added": 0,
+      "added": 1,
       "ok": true
     },
     {
@@ -297,10 +297,9 @@
       "bureau": null,
       "url": "https://www.careplan-renkei-support.jp/info/index.html",
       "type": "page-list",
-      "count": 0,
+      "count": 39,
       "added": 0,
-      "ok": false,
-      "error": "HTTP 404"
+      "ok": true
     },
     {
       "id": "mhlw-koyou-josei",
@@ -322,7 +321,7 @@
       "bureau": null,
       "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/zigyonushi/shienjigyou/03.html",
       "type": "page-list",
-      "count": 0,
+      "count": 1,
       "added": 0,
       "ok": true
     },
@@ -491,6 +490,34 @@
       "tags": [
         "障害福祉"
       ],
+      "systems": [],
+      "firstSeen": "2026-12-09"
+    },
+    {
+      "title": "第１回検討小委員会 資料",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77929.html",
+      "date": "2026-12-09",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-09"
+    },
+    {
+      "title": "こども性暴力防止法に関するシステムを当面運用しないことに伴う代替方策等に関する自治体・事業者向け説明会の開催について（オンライン）",
+      "link": "https://www.cfa.go.jp/press/488e8743-e39b-4c0f-9be5-94e0b7168a9e",
+      "date": "2026-12-09",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
       "systems": [],
       "firstSeen": "2026-12-09"
     },
@@ -797,6 +824,22 @@
       "pref": null,
       "bureau": null,
       "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-09"
+    },
+    {
+      "title": "看護職員向け研修管理システムに係る個人情報漏えいの可能性について",
+      "link": "https://www.pref.ibaraki.jp/hokenfukushi/kodomo/hoiku/20261209press.html",
+      "date": "2026-12-08",
+      "desc": "",
+      "source": "茨城県",
+      "sourceId": "ibaraki",
+      "region": "県",
+      "pref": "茨城県",
+      "bureau": null,
+      "tags": [
+        "訪問看護"
+      ],
       "systems": [],
       "firstSeen": "2026-12-09"
     },
