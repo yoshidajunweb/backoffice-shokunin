@@ -21,8 +21,8 @@
       "note": "1月1日現在の償却資産。地方税法第383条", "source": { "name": "地方税法 第383条", "url": "https://laws.e-gov.go.jp/" } },
     { "id": "01-gensen", "month": 1, "when": "1月20日", "title": "源泉所得税の納付（納期の特例：7〜12月分）", "for": ["労務・社保"], "systems": ["労務"], "scope": "全国", "kind": "納付", "to": "税務署",
       "note": "納期の特例を受けている事業所のみ", "source": { "name": "国税庁 タックスアンサー No.2505 源泉所得税及び復興特別所得税の納付期限と納期の特例", "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/gensen/2505.htm" } },
-    { "id": "01-careplan", "month": 1, "year": 2027, "when": "2027年1月", "title": "ケアプランデータ連携システムが介護保険資格確認等WEBサービスに統合（予定）", "for": ["訪問看護", "訪問介護"], "systems": ["介護"], "scope": "全国", "kind": "予定", "to": "",
-      "note": "統合後も使い続けるには別途登録が要る見込み。続報を待つ", "source": { "name": "ケアプランデータ連携システム サポートサイト お知らせ", "url": "https://www.careplan-renkei-support.jp/info/index.html" } },
+    { "id": "01-careplan", "month": 1, "year": 2027, "when": "2027/1/13 8:00", "title": "ケアプランデータ連携システムが介護保険資格確認等WEBサービスに統合（予定）", "for": ["訪問看護", "訪問介護"], "systems": ["介護"], "scope": "全国", "kind": "予定", "to": "",
+      "note": "介護WEBサービスで利用開始予定。継続利用には移行先での利用登録が必要です。送受信テストの推奨期間は1月13日〜19日", "source": { "name": "厚生労働省 介護保険最新情報 Vol.1552", "url": "https://www.mhlw.go.jp/content/001772420.pdf" } },
 
     { "id": "03-kenpo", "month": 3, "when": "3月分（4月納付分）から", "title": "協会けんぽの健康保険料率・介護保険料率の改定", "for": ["労務・社保"], "systems": ["労務"], "scope": "全国", "kind": "確認", "to": "",
       "note": "都道府県ごとに料率が違う。給与計算の設定を変える", "source": { "name": "全国健康保険協会 都道府県毎の保険料額表", "url": "https://www.kyoukaikenpo.or.jp/g7/cat330/sb3130/" } },
