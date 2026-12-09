@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T06:22:50.445Z",
+  "updated": "2026-12-09T06:42:49.852Z",
   "sources": [
     {
       "id": "wamnet",
@@ -10,7 +10,7 @@
       "url": "https://www.wam.go.jp/gyoseiShiryou/new_rss",
       "type": "rss",
       "count": 200,
-      "added": 3,
+      "added": 0,
       "ok": true
     },
     {
@@ -22,7 +22,7 @@
       "url": "https://www.mhlw.go.jp/stf/news.rdf",
       "type": "rss",
       "count": 141,
-      "added": 6,
+      "added": 0,
       "ok": true
     },
     {
@@ -46,7 +46,7 @@
       "url": "https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
       "type": "rss",
       "count": 12,
-      "added": 4,
+      "added": 0,
       "ok": true
     },
     {
@@ -274,7 +274,7 @@
       "url": "https://www.pref.chiba.lg.jp/homepage/shinchaku/shinchaku.xml",
       "type": "rss",
       "count": 3,
-      "added": 1,
+      "added": 0,
       "ok": true
     },
     {
@@ -286,7 +286,7 @@
       "url": "https://www.cfa.go.jp/news",
       "type": "page-list",
       "count": 10,
-      "added": 1,
+      "added": 0,
       "ok": true
     },
     {
@@ -364,24 +364,6 @@
     }
   ],
   "items": [
-    {
-      "title": "介護保険最新情報 Vol.1552 ケアプランデータ連携システムの介護保険資格確認等WEBサービスへの移行について（その2）",
-      "link": "https://www.mhlw.go.jp/content/001772420.pdf",
-      "date": "2026-11-25",
-      "desc": "厚生労働省の2026年11月25日付通知によると、新しいケアプランデータ連携機能は2027年1月13日（水）8:00に利用開始予定です。1月13日から19日までは送受信テストの推奨期間です。",
-      "source": "ケアプランデータ連携システム お知らせ",
-      "sourceId": "careplan",
-      "region": "国",
-      "pref": null,
-      "bureau": null,
-      "tags": [
-        "訪問介護"
-      ],
-      "systems": [
-        "介護"
-      ],
-      "firstSeen": "2026-12-06"
-    },
     {
       "title": "社会全体でこどもの悩みを受け止める全国フォーラムの開催",
       "link": "https://www.cfa.go.jp/policies/ijime-boushi/r08-nayami-forum",
@@ -3935,6 +3917,24 @@
       "tags": [],
       "systems": [],
       "firstSeen": "2026-12-02"
+    },
+    {
+      "title": "介護保険最新情報 Vol.1552 ケアプランデータ連携システムの介護保険資格確認等WEBサービスへの移行について（その2）",
+      "link": "https://www.mhlw.go.jp/content/001772420.pdf",
+      "date": "2026-11-25",
+      "desc": "厚生労働省の2026年11月25日付通知によると、新しいケアプランデータ連携機能は2027年1月13日（水）8:00に利用開始予定です。1月13日から19日までは送受信テストの推奨期間です。",
+      "source": "ケアプランデータ連携システム お知らせ",
+      "sourceId": "careplan",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "訪問介護"
+      ],
+      "systems": [
+        "介護"
+      ],
+      "firstSeen": "2026-12-06"
     },
     {
       "title": "採用情報（任期付職員（調査分析専門官又は主査）募集情報）",
