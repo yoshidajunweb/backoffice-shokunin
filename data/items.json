@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T19:24:17.418Z",
+  "updated": "2026-12-09T06:22:50.445Z",
   "sources": [
     {
       "id": "wamnet",
@@ -10,7 +10,7 @@
       "url": "https://www.wam.go.jp/gyoseiShiryou/new_rss",
       "type": "rss",
       "count": 200,
-      "added": 0,
+      "added": 3,
       "ok": true
     },
     {
@@ -21,8 +21,8 @@
       "bureau": null,
       "url": "https://www.mhlw.go.jp/stf/news.rdf",
       "type": "rss",
-      "count": 152,
-      "added": 3,
+      "count": 141,
+      "added": 6,
       "ok": true
     },
     {
@@ -45,8 +45,8 @@
       "bureau": null,
       "url": "https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
       "type": "rss",
-      "count": 16,
-      "added": 0,
+      "count": 12,
+      "added": 4,
       "ok": true
     },
     {
@@ -190,7 +190,7 @@
       "url": "https://www.fukushi.metro.tokyo.lg.jp/index.html/-/asset_publisher/uvrx/rss",
       "type": "rss",
       "count": 23,
-      "added": 1,
+      "added": 0,
       "ok": true
     },
     {
@@ -273,8 +273,8 @@
       "bureau": null,
       "url": "https://www.pref.chiba.lg.jp/homepage/shinchaku/shinchaku.xml",
       "type": "rss",
-      "count": 2,
-      "added": 0,
+      "count": 3,
+      "added": 1,
       "ok": true
     },
     {
@@ -286,7 +286,7 @@
       "url": "https://www.cfa.go.jp/news",
       "type": "page-list",
       "count": 10,
-      "added": 0,
+      "added": 1,
       "ok": true
     },
     {
@@ -297,9 +297,10 @@
       "bureau": null,
       "url": "https://www.careplan-renkei-support.jp/info/index.html",
       "type": "page-list",
-      "count": 39,
-      "added": 1,
-      "ok": true
+      "count": 0,
+      "added": 0,
+      "ok": false,
+      "error": "HTTP 404"
     },
     {
       "id": "mhlw-koyou-josei",
@@ -380,6 +381,136 @@
         "介護"
       ],
       "firstSeen": "2026-12-06"
+    },
+    {
+      "title": "社会全体でこどもの悩みを受け止める全国フォーラムの開催",
+      "link": "https://www.cfa.go.jp/policies/ijime-boushi/r08-nayami-forum",
+      "date": "2026-12-10",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-09"
+    },
+    {
+      "title": "第24回匿名介護情報等の提供に関する専門委員会",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77940.html",
+      "date": "2026-12-09",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-09"
+    },
+    {
+      "title": "ソロモン諸島戦没者遺骨引渡式の開催（令和８年12月）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77896.html",
+      "date": "2026-12-09",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-09"
+    },
+    {
+      "title": "第141社会保障審議会介護保険部会の開催について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77886.html",
+      "date": "2026-12-09",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "訪問介護"
+      ],
+      "systems": [
+        "介護"
+      ],
+      "firstSeen": "2026-12-09"
+    },
+    {
+      "title": "第279回社会保障審議会介護給付費分科会（Web会議）を開催します",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77815.html",
+      "date": "2026-12-09",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "訪問介護"
+      ],
+      "systems": [
+        "介護"
+      ],
+      "firstSeen": "2026-12-09"
+    },
+    {
+      "title": "令和８年度地域雇用活性化推進事業経験交流会を開催しました。",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77744.html",
+      "date": "2026-12-09",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-09"
+    },
+    {
+      "title": "第217回労働政策審議会労働条件分科会（資料）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77889.html",
+      "date": "2026-12-09",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-09"
+    },
+    {
+      "title": "令和8年度第1回千葉県障害者施策推進協議会の開催について（12月24日）",
+      "link": "https://www.pref.chiba.lg.jp/shoufuku/shingikai/shisakukyou/kaisai.html",
+      "date": "",
+      "desc": "",
+      "source": "千葉県",
+      "sourceId": "chiba",
+      "region": "県",
+      "pref": "千葉県",
+      "bureau": null,
+      "tags": [
+        "障害福祉"
+      ],
+      "systems": [],
+      "firstSeen": "2026-12-09"
     },
     {
       "title": "「第38回 労働政策審議会勤労者生活分科会」を開催します（開催案内）",
@@ -644,6 +775,48 @@
         "労務"
       ],
       "firstSeen": "2026-12-08"
+    },
+    {
+      "title": "第28回成年後見制度利用促進専門家会議について（令和8年12月14日開催予定）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23143&ct=070010010&from=rss",
+      "date": "2026-12-08",
+      "desc": "●主な議題（１）次期基本計画（最終とりまとめ）（案）についての意見交換※詳細は以下のリンクからご参照ください。第回成年後...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-09"
+    },
+    {
+      "title": "第65回 社会保障審議会 生活保護基準部会（令和8年12月8日開催）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23146&ct=010010220&from=rss",
+      "date": "2026-12-08",
+      "desc": "●主な議題・報告書（案）について・その他※詳細は以下のリンクからご参照ください。 （会議資料）：第回社会保障審議会生活保...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-09"
+    },
+    {
+      "title": "令和8年度 第3回 薬事審議会血液事業部会 運営委員会（令和8年12月22日開催予定）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23145&ct=070010030&from=rss",
+      "date": "2026-12-08",
+      "desc": "●主な議題感染症評価報告について血液製剤に関する感染症報告事例等について各調査会の概要について日本赤十字社における再発防...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-09"
     },
     {
       "title": "第14回自殺総合対策の推進に関する有識者会議資料",
@@ -1058,6 +1231,67 @@
       "tags": [],
       "systems": [],
       "firstSeen": "2026-12-08"
+    },
+    {
+      "title": "「自己資本比率規制（第１の柱・第３の柱）に関する告示」等の一部改正（案）の公表について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=225026074&Mode=0",
+      "date": "2026-12-07",
+      "desc": "案の公示日：2026/12/08受付締切日時：2027/01/08 15:00カテゴリー：金融、保険問合せ先（所管省庁・部局名等）：金融庁 Tel：03-3506-6000（代表） 銀行・証券監督局総務課健全性基準室（内線2358）",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-09"
+    },
+    {
+      "title": "介護保険法施行規則等の一部を改正する省令案に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260291&Mode=0",
+      "date": "2026-12-07",
+      "desc": "案の公示日：2026/12/08受付締切日時：2027/01/07 00:00カテゴリー：社会福祉問合せ先（所管省庁・部局名等）：厚生労働省老健局認知症施策・地域介護推進課（03-5253-1111）",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [
+        "介護"
+      ],
+      "firstSeen": "2026-12-09"
+    },
+    {
+      "title": "厚生労働大臣が定める介護支援専門員等に係る研修の基準及び介護保険法施行令第三十七条の十五第二項に規定する厚生労働大臣が定める基準の一部を改正する告示案に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260292&Mode=0",
+      "date": "2026-12-07",
+      "desc": "案の公示日：2026/12/08受付締切日時：2027/01/07 00:00カテゴリー：社会福祉問合せ先（所管省庁・部局名等）：厚生労働省老健局認知症施策・地域介護推進課（03-5253-1111）",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [
+        "介護",
+        "労務"
+      ],
+      "firstSeen": "2026-12-09"
+    },
+    {
+      "title": "放送システム委員会報告（案）に対する意見募集 －「放送システムに関する技術的条件」のうち「マイクロ波帯を使用する放送事業用無線局（STL/TTL/TSL）の高度化のための技術的条件」－",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210804&Mode=0",
+      "date": "2026-12-07",
+      "desc": "案の公示日：2026/12/08受付締切日時：2027/01/12 23:59カテゴリー：電気通信問合せ先（所管省庁・部局名等）：総務省情報流通行政局放送技術課 TEL: 03-5253-5787",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-09"
     },
     {
       "title": "介護保険最新情報Vol.1558（PDF：642KB）",
