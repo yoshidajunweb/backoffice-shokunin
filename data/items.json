@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T23:51:59.225Z",
+  "updated": "2026-12-11T11:22:05.546Z",
   "sources": [
     {
       "id": "wamnet",
@@ -10,7 +10,7 @@
       "url": "https://www.wam.go.jp/gyoseiShiryou/new_rss",
       "type": "rss",
       "count": 200,
-      "added": 3,
+      "added": 0,
       "ok": true
     },
     {
@@ -21,8 +21,8 @@
       "bureau": null,
       "url": "https://www.mhlw.go.jp/stf/news.rdf",
       "type": "rss",
-      "count": 140,
-      "added": 0,
+      "count": 134,
+      "added": 7,
       "ok": true
     },
     {
@@ -45,8 +45,8 @@
       "bureau": null,
       "url": "https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
       "type": "rss",
-      "count": 11,
-      "added": 0,
+      "count": 17,
+      "added": 10,
       "ok": true
     },
     {
@@ -142,7 +142,7 @@
       "url": "https://kouseikyoku.mhlw.go.jp/kinki/news/news.xml",
       "type": "rss",
       "count": 5,
-      "added": 1,
+      "added": 0,
       "ok": true
     },
     {
@@ -189,8 +189,8 @@
       "bureau": null,
       "url": "https://www.fukushi.metro.tokyo.lg.jp/index.html/-/asset_publisher/uvrx/rss",
       "type": "rss",
-      "count": 23,
-      "added": 0,
+      "count": 22,
+      "added": 1,
       "ok": true
     },
     {
@@ -226,7 +226,7 @@
       "url": "https://www.pref.aichi.jp/rss/10/list1.xml",
       "type": "rss",
       "count": 2,
-      "added": 0,
+      "added": 1,
       "ok": true
     },
     {
@@ -237,8 +237,8 @@
       "bureau": null,
       "url": "https://www.pref.fukuoka.lg.jp/rss/10/life3.xml",
       "type": "rss",
-      "count": 31,
-      "added": 0,
+      "count": 29,
+      "added": 1,
       "ok": true
     },
     {
@@ -249,7 +249,7 @@
       "bureau": null,
       "url": "https://www.pref.hokkaido.lg.jp/news/oshirase/rss.xml",
       "type": "rss",
-      "count": 3,
+      "count": 2,
       "added": 0,
       "ok": true
     },
@@ -273,7 +273,7 @@
       "bureau": null,
       "url": "https://www.pref.chiba.lg.jp/homepage/shinchaku/shinchaku.xml",
       "type": "rss",
-      "count": 3,
+      "count": 2,
       "added": 0,
       "ok": true
     },
@@ -286,7 +286,7 @@
       "url": "https://www.cfa.go.jp/news",
       "type": "page-list",
       "count": 10,
-      "added": 0,
+      "added": 3,
       "ok": true
     },
     {
@@ -364,6 +364,174 @@
     }
   ],
   "items": [
+    {
+      "title": "第34回キャリアコンサルタント登録制度等に関する検討会（会議資料）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78020.html",
+      "date": "2026-12-11",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "title": "一人親方の特別加入団体の保険関係消滅について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77987.html",
+      "date": "2026-12-11",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "title": "令和８年度リスクコミュニケーション「ゼロから始める！化学物質管理セミナー」の開催について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77424.html",
+      "date": "2026-12-11",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "title": "政策と決算との対応について",
+      "link": "https://www.mhlw.go.jp/wp/yosan/other/r07/kessan.html",
+      "date": "2026-12-11",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "title": "採用情報（任期付職員（医師共用試験専門官又は主査）募集情報）",
+      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-ishikyouyoushikensenmonkan.html",
+      "date": "2026-12-11",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "title": "採用情報（任期付職員（医事課長補佐又は主査）募集情報）",
+      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-ijikachohosa.html",
+      "date": "2026-12-11",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "title": "「第12回電子処方箋等検討ワーキンググループ」を開催します（開催案内）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77876.html",
+      "date": "2026-12-11",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "title": "令和9年度採用 児童相談所・一時保護所等の臨時的任用職員を募集します",
+      "link": "https://www.pref.aichi.jp/soshiki/fukushi-somu/rinzitekininyou2026.html",
+      "date": "2026-12-11",
+      "desc": "臨時的任用職員 社会福祉 福祉局 児童相談センター 福祉相談センター 児童相談所 児相 求人 臨任 公務員 役所 児童福祉司 児童心理司 援助 一時保護所 生活支援 心理 教育 社会 愛知学園 医療療育総合センター はるひの家 保育士 看護師",
+      "source": "愛知県",
+      "sourceId": "aichi",
+      "region": "県",
+      "pref": "愛知県",
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "title": "介護特定技能外国人マッチング支援事業受入れ施設見学会の開催について",
+      "link": "https://www.pref.fukuoka.lg.jp/contents/kaigotokuteiginou-matching4.html",
+      "date": "2026-12-11",
+      "desc": "介護特定技能外国人マッチング支援事業",
+      "source": "福岡県（健康・福祉・子育て）",
+      "sourceId": "fukuoka",
+      "region": "県",
+      "pref": "福岡県",
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "title": "中司大臣記者会見（令和8年12月11日）",
+      "link": "https://www.cfa.go.jp/speech/67ef0fa8",
+      "date": "2026-12-11",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "title": "第4回こどもの貧困対策推進ワーキンググループの開催について",
+      "link": "https://www.cfa.go.jp/press/35808686-00e1-44fa-8596-f99c17981701",
+      "date": "2026-12-11",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "title": "第4回こどもの貧困対策推進ワーキンググループ",
+      "link": "https://www.cfa.go.jp/councils/shingikai/hinkon_hitorioya/8e2a291f",
+      "date": "2026-12-11",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-11"
+    },
     {
       "title": "社会全体でこどもの悩みを受け止める全国フォーラムの開催",
       "link": "https://www.cfa.go.jp/policies/ijime-boushi/r08-nayami-forum",
@@ -653,6 +821,108 @@
         "医療"
       ],
       "firstSeen": "2026-12-10"
+    },
+    {
+      "title": "「犯罪被害者等給付金の支給等による犯罪被害者等の支援に関する法律施行令の一部を改正する政令案」に対する意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=120260030&Mode=0",
+      "date": "2026-12-10",
+      "desc": "案の公示日：2026/12/11受付締切日時：2027/01/10 00:00カテゴリー：警察問合せ先（所管省庁・部局名等）：警察庁犯罪被害者等施策推進課 電話：03-3581-0141（内線2828）",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "title": "「犯罪被害給付制度事務処理要領の改正案」に対する意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=120260031&Mode=0",
+      "date": "2026-12-10",
+      "desc": "案の公示日：2026/12/11受付締切日時：2027/01/10 00:00カテゴリー：警察問合せ先（所管省庁・部局名等）：警察庁犯罪被害者等施策推進課 電話：03-3581-0141（内線2828）",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "title": "旧簡易ガスみなしガス小売事業者の指定旧供給地点の指定の解除（近畿経済産業局所管分）（令和８年１１月報告分）に対する意見公募要領",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320128&Mode=0",
+      "date": "2026-12-10",
+      "desc": "案の公示日：2026/12/11受付締切日時：2027/01/11 23:59カテゴリー：工業問合せ先（所管省庁・部局名等）：近畿経済産業局 資源エネルギー環境部 電力・ガス事業課 パブリックコメント担当",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "title": "経済連携協定に基づく特定原産地証明書の発給等に関する法律施行令の一部を改正する政令案に対する意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320130&Mode=0",
+      "date": "2026-12-10",
+      "desc": "案の公示日：2026/12/11受付締切日時：2027/01/11 23:59カテゴリー：外国為替、貿易問合せ先（所管省庁・部局名等）：経済産業省貿易経済安全保障局原産地証明室 パブリックコメント担当",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "title": "学校教育法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令案に対する意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=185001518&Mode=0",
+      "date": "2026-12-10",
+      "desc": "案の公示日：2026/12/11受付締切日時：2027/01/11 23:59カテゴリー：教育問合せ先（所管省庁・部局名等）：文部科学省初等中等教育局教科書課 03-6734-2576 kyokasyo@mext.go.jp",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "title": "生活保護システム及びレセプト管理システムに関して厚生労働大臣が定める機能要件の標準の細目並びに実装区分及び適合基準日並びに帳票要件の標準の細目並びに実装区分及び適合基準日その他書面の出力に際し必要な事項の一部を改正する件について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260298&Mode=0",
+      "date": "2026-12-10",
+      "desc": "案の公示日：2026/12/11受付締切日時：2027/01/13 00:00カテゴリー：社会福祉問合せ先（所管省庁・部局名等）：厚生労働省社会・援護局保護課",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "title": "ワーキングケアラー支援ポータルサイト「つながる介護navi Tokyo」運用開始",
+      "link": "https://www.fukushi.metro.tokyo.lg.jp/information/press/2026/12/121109",
+      "date": "2026-12-10",
+      "desc": "東京都福祉局の12月11日 ワーキングケアラー支援ポータルサイト「つながる介護navi Tokyo」運用開始(12月)です。",
+      "source": "東京都福祉局 報道発表",
+      "sourceId": "tokyo",
+      "region": "県",
+      "pref": "東京都",
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-11"
     },
     {
       "title": "第24回匿名介護情報等の提供に関する専門委員会",
@@ -979,6 +1249,66 @@
       "tags": [],
       "systems": [],
       "firstSeen": "2026-12-10"
+    },
+    {
+      "title": "特定個人情報保護評価書（全項目評価書）（案）に対する意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155260732&Mode=0",
+      "date": "2026-12-09",
+      "desc": "案の公示日：2026/12/10受付締切日時：2027/01/09 09:30カテゴリー：建築、住宅問合せ先（所管省庁・部局名等）：国土交通省住宅局建築指導課",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "title": "J－クレジット制度文書の改定案に対する意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320133&Mode=0",
+      "date": "2026-12-09",
+      "desc": "案の公示日：2026/12/10受付締切日時：2026/12/24 18:00カテゴリー：環境保全問合せ先（所管省庁・部局名等）：経済産業省GXグループ環境政策課GX推進企画室",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "title": "健康保険法施行規則の一部を改正する省令案及び健康保険法施行規則附則第一条の十一の規定により読み替えられた同令第百三十五条の二の二第二項第一号及び第百三十五条の七第一号イの規定に基づき厚生労働大臣が定める額（案）について（概要）",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260300&Mode=0",
+      "date": "2026-12-09",
+      "desc": "案の公示日：2026/12/10受付締切日時：2027/01/09 23:59カテゴリー：社会保険問合せ先（所管省庁・部局名等）：厚生労働省保険局保険課",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "title": "児童手当システムに関して内閣総理大臣が定める機能要件の標準の細目並びに実装区分及び適合基準日並びに帳票要件の標準の実装区分及び適合基準日並びに書面の出力に際し必要な事項及び内閣総理大臣が認める地方公共団体の児童手当システムに係る機能要件の標準又は帳票要件の標準の経過措置及び内閣総理大臣が認める地方公共団体の一部を改正する告示(案）に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=141000250&Mode=0",
+      "date": "2026-12-09",
+      "desc": "案の公示日：2026/12/10受付締切日時：2026/12/24 00:00カテゴリー：社会福祉問合せ先（所管省庁・部局名等）：こども家庭庁成育局成育環境課児童手当管理室",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-11"
     },
     {
       "title": "「第38回 労働政策審議会勤労者生活分科会」を開催します（開催案内）",
