@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T11:41:42.395Z",
+  "updated": "2026-12-12T22:58:33.044Z",
   "sources": [
     {
       "id": "wamnet",
@@ -22,7 +22,7 @@
       "url": "https://www.mhlw.go.jp/stf/news.rdf",
       "type": "rss",
       "count": 121,
-      "added": 1,
+      "added": 0,
       "ok": true
     },
     {
