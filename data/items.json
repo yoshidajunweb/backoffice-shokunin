@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T11:22:05.546Z",
+  "updated": "2026-12-12T00:18:05.971Z",
   "sources": [
     {
       "id": "wamnet",
@@ -22,7 +22,7 @@
       "url": "https://www.mhlw.go.jp/stf/news.rdf",
       "type": "rss",
       "count": 134,
-      "added": 7,
+      "added": 0,
       "ok": true
     },
     {
@@ -45,8 +45,8 @@
       "bureau": null,
       "url": "https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
       "type": "rss",
-      "count": 17,
-      "added": 10,
+      "count": 22,
+      "added": 7,
       "ok": true
     },
     {
@@ -190,7 +190,7 @@
       "url": "https://www.fukushi.metro.tokyo.lg.jp/index.html/-/asset_publisher/uvrx/rss",
       "type": "rss",
       "count": 22,
-      "added": 1,
+      "added": 0,
       "ok": true
     },
     {
@@ -226,7 +226,7 @@
       "url": "https://www.pref.aichi.jp/rss/10/list1.xml",
       "type": "rss",
       "count": 2,
-      "added": 1,
+      "added": 0,
       "ok": true
     },
     {
@@ -238,7 +238,7 @@
       "url": "https://www.pref.fukuoka.lg.jp/rss/10/life3.xml",
       "type": "rss",
       "count": 29,
-      "added": 1,
+      "added": 0,
       "ok": true
     },
     {
@@ -286,7 +286,7 @@
       "url": "https://www.cfa.go.jp/news",
       "type": "page-list",
       "count": 10,
-      "added": 3,
+      "added": 0,
       "ok": true
     },
     {
@@ -322,7 +322,7 @@
       "bureau": null,
       "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/zigyonushi/shienjigyou/03.html",
       "type": "page-list",
-      "count": 0,
+      "count": 1,
       "added": 0,
       "ok": true
     },
@@ -531,6 +531,20 @@
       "tags": [],
       "systems": [],
       "firstSeen": "2026-12-11"
+    },
+    {
+      "title": "「譲渡担保契約及び所有権留保契約に関する法律及び譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律の施行に伴う関係政令の整備等に関する政令案」に関する意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=300080361&Mode=0",
+      "date": "2026-12-11",
+      "desc": "案の公示日：2026/12/12受付締切日時：2027/01/12 23:59カテゴリー：民事問合せ先（所管省庁・部局名等）：法務省民事局商事課 03-3580-4111（内線2377）",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-12"
     },
     {
       "title": "社会全体でこどもの悩みを受け止める全国フォーラムの開催",
@@ -923,6 +937,94 @@
       "tags": [],
       "systems": [],
       "firstSeen": "2026-12-11"
+    },
+    {
+      "title": "発電用火力設備の技術基準の解釈の一部を改正する規程",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320131&Mode=0",
+      "date": "2026-12-10",
+      "desc": "案の公示日：2026/12/11受付締切日時：2027/01/09 10:00カテゴリー：工業問合せ先（所管省庁・部局名等）：経済産業省 産業保安・安全グループ 電力安全課",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "title": "高齢者の医療の確保に関する法律による保険者の前期高齢者交付金等の額の算定等に関する省令の一部を改正する省令案に関する意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260301&Mode=0",
+      "date": "2026-12-10",
+      "desc": "案の公示日：2026/12/11受付締切日時：2027/01/11 00:00カテゴリー：社会保険問合せ先（所管省庁・部局名等）：厚生労働省保険局高齢者医療課 電話：03-3595-2090",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "title": "道路運送車両法施行規則の一部を改正する省令案に関する意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155260942&Mode=0",
+      "date": "2026-12-10",
+      "desc": "案の公示日：2026/12/11受付締切日時：2027/01/11 23:59カテゴリー：陸運問合せ先（所管省庁・部局名等）：国土交通省 物流・自動車局 自動車整備課",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "title": "「電気事業法に基づく経済産業大臣の処分に係る審査基準等の一部を改正する訓令​（案）」に対する意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=620340108&Mode=0",
+      "date": "2026-12-10",
+      "desc": "案の公示日：2026/12/11受付締切日時：2027/01/10 23:59カテゴリー：工業問合せ先（所管省庁・部局名等）：資源エネルギー庁電力・ガス事業部電力産業・市場室",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "title": "指定居宅サービス等の事業の人員、設備及び運営に関する基準等の一部を改正する省令案に関する意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260288&Mode=0",
+      "date": "2026-12-10",
+      "desc": "案の公示日：2026/12/11受付締切日時：2027/01/10 23:59カテゴリー：社会福祉問合せ先（所管省庁・部局名等）：厚生労働省老健局老人保健課",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [
+        "介護"
+      ],
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "title": "指定登録施設介護支援等の事業の人員及び運営並びに指定登録施設介護予防支援等に係る介護予防のための効果的な支援の方法に関する基準（仮称）案に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260299&Mode=0",
+      "date": "2026-12-10",
+      "desc": "案の公示日：2026/12/11受付締切日時：2027/01/10 23:59カテゴリー：社会福祉問合せ先（所管省庁・部局名等）：厚生労働省老健局認知症施策・地域介護推進課",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [
+        "介護"
+      ],
+      "firstSeen": "2026-12-12"
     },
     {
       "title": "第24回匿名介護情報等の提供に関する専門委員会",
