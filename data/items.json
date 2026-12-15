@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T03:21:21.046Z",
+  "updated": "2026-12-15T15:54:35.813Z",
   "sources": [
     {
       "id": "wamnet",
@@ -10,7 +10,7 @@
       "url": "https://www.wam.go.jp/gyoseiShiryou/new_rss",
       "type": "rss",
       "count": 200,
-      "added": 5,
+      "added": 0,
       "ok": true
     },
     {
@@ -21,8 +21,8 @@
       "bureau": null,
       "url": "https://www.mhlw.go.jp/stf/news.rdf",
       "type": "rss",
-      "count": 129,
-      "added": 9,
+      "count": 137,
+      "added": 8,
       "ok": true
     },
     {
@@ -46,7 +46,7 @@
       "url": "https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
       "type": "rss",
       "count": 15,
-      "added": 11,
+      "added": 0,
       "ok": true
     },
     {
@@ -82,7 +82,7 @@
       "url": "https://www.pref.ibaraki.jp/hokenfukushi/shofuku/jiritsu/shofuku/e/01_jigyoushomuke/08_osirase.html",
       "type": "page-list",
       "count": 35,
-      "added": 1,
+      "added": 0,
       "ok": true
     },
     {
@@ -226,7 +226,7 @@
       "url": "https://www.pref.aichi.jp/rss/10/list1.xml",
       "type": "rss",
       "count": 2,
-      "added": 1,
+      "added": 0,
       "ok": true
     },
     {
@@ -238,7 +238,7 @@
       "url": "https://www.pref.fukuoka.lg.jp/rss/10/life3.xml",
       "type": "rss",
       "count": 30,
-      "added": 1,
+      "added": 0,
       "ok": true
     },
     {
@@ -286,7 +286,7 @@
       "url": "https://www.cfa.go.jp/news",
       "type": "page-list",
       "count": 10,
-      "added": 0,
+      "added": 7,
       "ok": true
     },
     {
@@ -297,9 +297,10 @@
       "bureau": null,
       "url": "https://www.careplan-renkei-support.jp/info/index.html",
       "type": "page-list",
-      "count": 39,
+      "count": 0,
       "added": 0,
-      "ok": true
+      "ok": false,
+      "error": "HTTP 404"
     },
     {
       "id": "mhlw-koyou-josei",
@@ -321,7 +322,7 @@
       "bureau": null,
       "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/zigyonushi/shienjigyou/03.html",
       "type": "page-list",
-      "count": 1,
+      "count": 0,
       "added": 0,
       "ok": true
     },
@@ -467,6 +468,226 @@
       "bureau": null,
       "tags": [
         "障害福祉"
+      ],
+      "systems": [
+        "障害"
+      ],
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "title": "令和８年度キャリア教育推進連携シンポジウムを1月26日に開催します",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77944.html",
+      "date": "2026-12-15",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "title": "第63回厚生科学審議会疾病対策部会造血幹細胞移植委員会 (Web会議) を開催します",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77843.html",
+      "date": "2026-12-15",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "title": "第66回社会保障審議会生活保護基準部会 資料",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78079.html",
+      "date": "2026-12-15",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "title": "第225回社会保障審議会医療保険部会（ペーパーレス）の開催について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78038.html",
+      "date": "2026-12-15",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "訪問看護"
+      ],
+      "systems": [
+        "医療"
+      ],
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "title": "「第39回 労働政策審議会勤労者生活分科会」を開催します（開催案内）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78025.html",
+      "date": "2026-12-15",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "title": "第280回社会保障審議会介護給付費分科会（Web会議）を開催します",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77903.html",
+      "date": "2026-12-15",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "訪問介護"
+      ],
+      "systems": [
+        "介護"
+      ],
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "title": "第７回「労働基準法における「労働者」に関する研究会」を開催します",
+      "link": "https://www.mhlw.go.jp/stf/newpage_76114.html",
+      "date": "2026-12-15",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "title": "第2回こどもに対する暴力をなくすためのグローバル閣僚会合（2026年11月18日・19日、フィリピン）への参加",
+      "link": "https://www.cfa.go.jp/policies/international/20261118",
+      "date": "2026-12-15",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "title": "中司大臣記者会見（令和8年12月15日）",
+      "link": "https://www.cfa.go.jp/speech/cc8522c6",
+      "date": "2026-12-15",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "title": "青少年インターネット環境の整備等に関する検討会（第74回）及び青少年インターネット環境整備法の在り方等に関する検討ワーキンググループ（第15回）の合同開催",
+      "link": "https://www.cfa.go.jp/press/29bdff3a-0750-48b5-97da-a587d7a45d0d",
+      "date": "2026-12-15",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "title": "青少年インターネット環境の整備等に関する検討会 第74回会合 青少年インターネット環境整備法の在り方等に関する検討ワーキンググループ 第15回会合 合同会議の開催案内",
+      "link": "https://www.cfa.go.jp/councils/internet-kaigi/0ba284bb",
+      "date": "2026-12-15",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "title": "「はじめの100か月の育ちビジョン」地域コーディネーター養成事業 全国3都市で地方キャラバンを開催します",
+      "link": "https://www.cfa.go.jp/press/86e116a2-36e9-4cdd-b06b-1a36ce2aeb99",
+      "date": "2026-12-15",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "title": "第23回 こども家庭審議会障害児支援部会の開催",
+      "link": "https://www.cfa.go.jp/press/b9819187-04a9-4bbc-a9a2-0bfb59b3bfe4",
+      "date": "2026-12-15",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "障害児通所"
+      ],
+      "systems": [
+        "障害"
+      ],
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "title": "こども家庭審議会障害児支援部会（第23回）",
+      "link": "https://www.cfa.go.jp/councils/shingikai/shougaiji_shien/1b066bcc",
+      "date": "2026-12-15",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "障害児通所"
       ],
       "systems": [
         "障害"
@@ -933,6 +1154,20 @@
       "systems": [
         "障害"
       ],
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "title": "第７回 健康・医療・介護情報利活用検討会 医療等情報の二次利用に関するワーキンググループの開催案内",
+      "link": "https://www.mhlw.go.jp/stf/shingi/0001210262_00108.html",
+      "date": "2026-12-14",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
       "firstSeen": "2026-12-15"
     },
     {
