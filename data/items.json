@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T09:41:35.801Z",
+  "updated": "2026-12-16T17:51:05.705Z",
   "sources": [
     {
       "id": "wamnet",
@@ -10,7 +10,7 @@
       "url": "https://www.wam.go.jp/gyoseiShiryou/new_rss",
       "type": "rss",
       "count": 200,
-      "added": 3,
+      "added": 0,
       "ok": true
     },
     {
@@ -21,8 +21,8 @@
       "bureau": null,
       "url": "https://www.mhlw.go.jp/stf/news.rdf",
       "type": "rss",
-      "count": 142,
-      "added": 12,
+      "count": 127,
+      "added": 1,
       "ok": true
     },
     {
@@ -238,7 +238,7 @@
       "url": "https://www.pref.fukuoka.lg.jp/rss/10/life3.xml",
       "type": "rss",
       "count": 31,
-      "added": 1,
+      "added": 0,
       "ok": true
     },
     {
@@ -286,7 +286,7 @@
       "url": "https://www.cfa.go.jp/news",
       "type": "page-list",
       "count": 10,
-      "added": 2,
+      "added": 0,
       "ok": true
     },
     {
@@ -2185,6 +2185,20 @@
       "tags": [],
       "systems": [],
       "firstSeen": "2026-12-12"
+    },
+    {
+      "title": "臨床研究法に関する相談窓口",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78019.html",
+      "date": "2026-12-11",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-16"
     },
     {
       "title": "社会全体でこどもの悩みを受け止める全国フォーラムの開催",
