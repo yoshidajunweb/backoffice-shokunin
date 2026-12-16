@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T02:51:43.181Z",
+  "updated": "2026-12-16T09:41:35.801Z",
   "sources": [
     {
       "id": "wamnet",
@@ -10,7 +10,7 @@
       "url": "https://www.wam.go.jp/gyoseiShiryou/new_rss",
       "type": "rss",
       "count": 200,
-      "added": 9,
+      "added": 3,
       "ok": true
     },
     {
@@ -21,8 +21,8 @@
       "bureau": null,
       "url": "https://www.mhlw.go.jp/stf/news.rdf",
       "type": "rss",
-      "count": 130,
-      "added": 3,
+      "count": 142,
+      "added": 12,
       "ok": true
     },
     {
@@ -46,7 +46,7 @@
       "url": "https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
       "type": "rss",
       "count": 19,
-      "added": 5,
+      "added": 0,
       "ok": true
     },
     {
@@ -237,8 +237,8 @@
       "bureau": null,
       "url": "https://www.pref.fukuoka.lg.jp/rss/10/life3.xml",
       "type": "rss",
-      "count": 30,
-      "added": 0,
+      "count": 31,
+      "added": 1,
       "ok": true
     },
     {
@@ -286,7 +286,7 @@
       "url": "https://www.cfa.go.jp/news",
       "type": "page-list",
       "count": 10,
-      "added": 0,
+      "added": 2,
       "ok": true
     },
     {
@@ -399,6 +399,196 @@
       "desc": "",
       "source": "厚生労働省 新着情報",
       "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "第26回医薬品等行政評価・監視委員会を開催します",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78056.html",
+      "date": "2026-12-16",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "第215回労働政策審議会労働条件分科会 議事録（2026年11月17日）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78119.html",
+      "date": "2026-12-16",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "第142社会保障審議会介護保険部会の開催について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78066.html",
+      "date": "2026-12-16",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "訪問介護"
+      ],
+      "systems": [
+        "介護"
+      ],
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "「第96回 労働政策審議会勤労者生活分科会中小企業退職金共済部会」を開催します（開催案内）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78053.html",
+      "date": "2026-12-16",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "令和８年度「テレワーク推進企業等厚生労働大臣表彰（輝くテレワーク賞)」の受賞者を決定しました～令和９年１月８日（金）に総務大臣表彰と併せて表彰式を開催～",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78017.html",
+      "date": "2026-12-16",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "薬の情報管理に関する記事を公開しました～電子処方箋で薬の情報管理・共有をもっと便利に～",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78010.html",
+      "date": "2026-12-16",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "令和８年度第３回 厚生科学審議会医薬品医療機器制度部会の開催について（Web併用）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77962.html",
+      "date": "2026-12-16",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "第190回労働政策審議会安全衛生分科会（開催案内）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77884.html",
+      "date": "2026-12-16",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "第５９回特定石綿被害建設業務労働者等認定審査会 開催案内",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77752.html",
+      "date": "2026-12-16",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "採用情報（期間業務職員（政策統括官（情報政策担当））募集情報）",
+      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-kenkou_seikatueiseikyoku01_00007.html",
+      "date": "2026-12-16",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "人工妊娠中絶一時金認定審査部会（第22回）の会議資料",
+      "link": "https://www.cfa.go.jp/councils/jinkoninshinchuzetsu-ichijikin/de869c6b",
+      "date": "2026-12-16",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "第4回乳幼児の健康診査等のあり方に関する検討会開催",
+      "link": "https://www.cfa.go.jp/press/7f423711-28e0-40fc-b4f9-d72cf8a40b0a",
+      "date": "2026-12-16",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
       "region": "国",
       "pref": null,
       "bureau": null,
@@ -872,6 +1062,104 @@
       "bureau": null,
       "tags": [],
       "systems": [],
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "風しん最新情報（令和8年12月15日更新）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23179&ct=030100130&from=rss",
+      "date": "2026-12-15",
+      "desc": "●概略風しんの発生動向に関する速報グラフ等を掲載しています。（国立感染症研究所感染症疫学センターホームページより）●関連...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "第147回 労働政策審議会障害者雇用分科会（令和8年12月22日開催予定）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23181&ct=070010010&from=rss",
+      "date": "2026-12-15",
+      "desc": "●主な議題（１）意見書（案）について（２）年度の年度目標に係る中間評価について※詳細は以下のリンクからご参照ください...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "麻しん最新情報（令和8年12月15日更新）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23180&ct=030100110&from=rss",
+      "date": "2026-12-15",
+      "desc": "●概略麻しんの発生動向に関する速報グラフ等を掲載しています。（国立感染症研究所感染症疫学センターホームページより）●関連...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "「令和７年度 石綿による疾病に関する労災保険給付などの請求・決定状況まとめ（確定値）」を公表します",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77981.html",
+      "date": "2026-12-15",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "「令和７年度石綿ばく露作業による労災認定等事業場」を公表します",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77975.html",
+      "date": "2026-12-15",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "サービス管理責任者・児童発達支援管理責任者について",
+      "link": "https://www.pref.fukuoka.lg.jp/contents/sabijikan-youken.html",
+      "date": "2026-12-15",
+      "desc": "",
+      "source": "福岡県（健康・福祉・子育て）",
+      "sourceId": "fukuoka",
+      "region": "県",
+      "pref": "福岡県",
+      "bureau": null,
+      "tags": [
+        "障害児通所"
+      ],
+      "systems": [
+        "障害"
+      ],
       "firstSeen": "2026-12-16"
     },
     {
