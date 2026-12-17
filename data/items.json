@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T02:01:36.981Z",
+  "updated": "2026-12-17T14:03:38.566Z",
   "sources": [
     {
       "id": "wamnet",
@@ -10,7 +10,7 @@
       "url": "https://www.wam.go.jp/gyoseiShiryou/new_rss",
       "type": "rss",
       "count": 200,
-      "added": 5,
+      "added": 0,
       "ok": true
     },
     {
@@ -21,8 +21,8 @@
       "bureau": null,
       "url": "https://www.mhlw.go.jp/stf/news.rdf",
       "type": "rss",
-      "count": 130,
-      "added": 2,
+      "count": 141,
+      "added": 9,
       "ok": true
     },
     {
@@ -45,10 +45,9 @@
       "bureau": null,
       "url": "https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
       "type": "rss",
-      "count": 0,
-      "added": 0,
-      "ok": false,
-      "error": "HTTP 403"
+      "count": 13,
+      "added": 1,
+      "ok": true
     },
     {
       "id": "kanto",
@@ -191,7 +190,7 @@
       "url": "https://www.fukushi.metro.tokyo.lg.jp/index.html/-/asset_publisher/uvrx/rss",
       "type": "rss",
       "count": 22,
-      "added": 0,
+      "added": 1,
       "ok": true
     },
     {
@@ -214,8 +213,8 @@
       "bureau": null,
       "url": "https://www.pref.osaka.lg.jp/shinchaku/shinchaku.xml",
       "type": "rss",
-      "count": 3,
-      "added": 0,
+      "count": 4,
+      "added": 1,
       "ok": true
     },
     {
@@ -287,7 +286,7 @@
       "url": "https://www.cfa.go.jp/news",
       "type": "page-list",
       "count": 10,
-      "added": 0,
+      "added": 2,
       "ok": true
     },
     {
@@ -298,9 +297,10 @@
       "bureau": null,
       "url": "https://www.careplan-renkei-support.jp/info/index.html",
       "type": "page-list",
-      "count": 39,
+      "count": 0,
       "added": 0,
-      "ok": true
+      "ok": false,
+      "error": "HTTP 404"
     },
     {
       "id": "mhlw-koyou-josei",
@@ -385,6 +385,176 @@
       "desc": "",
       "source": "厚生労働省 新着情報",
       "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "title": "第63回厚生科学審議会疾病対策部会造血幹細胞移植委員会 資料",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77835.html",
+      "date": "2026-12-17",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "title": "上野厚生労働大臣 閣議後記者会見のお知らせ",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78154.html",
+      "date": "2026-12-17",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "title": "採用情報（期間業務職員（医薬局）募集情報）",
+      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-iyakukyoku02-gizyutsusutahhu.html",
+      "date": "2026-12-17",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "title": "第188回医学的検証作業グループ",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78014.html",
+      "date": "2026-12-17",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "title": "第401回労働政策審議会職業安定分科会労働力需給制度部会（開催案内）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77974.html",
+      "date": "2026-12-17",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "title": "第80回労働政策審議会人材開発分科会監理団体審査部会 開催案内",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77638.html",
+      "date": "2026-12-17",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "title": "第4回厚生科学審議会医療用医薬品迅速・安定供給部会 開催案内",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78139.html",
+      "date": "2026-12-17",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "title": "令和９年度障害福祉報酬改定の基本的な方向性について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78081.html",
+      "date": "2026-12-17",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "障害福祉"
+      ],
+      "systems": [
+        "障害"
+      ],
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "title": "令和8年度大阪府新成人数及び「成人の日」行事について",
+      "link": "https://www.pref.osaka.lg.jp/hodo/fumin/o090136/prs_51111.html",
+      "date": "2026-12-17",
+      "desc": "府内の新成人［18歳］の人数女別では、男性が39,475人、女性が37,548人となっています。は、76,522人で、男",
+      "source": "大阪府",
+      "sourceId": "osaka",
+      "region": "県",
+      "pref": "大阪府",
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "title": "プレコンサポーター（基礎編修了者）が1万人を突破しました",
+      "link": "https://www.cfa.go.jp/press/c23fda97-2a38-43f2-a69d-acd32c02ec91",
+      "date": "2026-12-17",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "title": "科学技術部会（第18回）の会議資料",
+      "link": "https://www.cfa.go.jp/councils/shingikai/kagaku_gijutsu/4399552a",
+      "date": "2026-12-17",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
       "region": "国",
       "pref": null,
       "bureau": null,
@@ -696,6 +866,36 @@
       "systems": [
         "介護"
       ],
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "title": "「行政手続における特定の個人を識別するための番号の利用等に関する法律別表の主務省令で定める事務を定める命令及び行政手続における特定の個人を識別するための番号の利用等に関する法律第十九条第八号に基づく利用特定個人情報の提供に関する命令の一部を改正する命令案」について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=290612021&Mode=0",
+      "date": "2026-12-16",
+      "desc": "案の公示日：2026/12/17受付締切日時：2027/01/20 23:59カテゴリー：行政手続問合せ先（所管省庁・部局名等）：デジタル庁デジタル社会共通機能グループ（TEL）03-4477-6775",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "title": "第43回障害者のためのふれあいコンサートを開催",
+      "link": "https://www.fukushi.metro.tokyo.lg.jp/information/press/2026/12/121702",
+      "date": "2026-12-16",
+      "desc": "東京都福祉局の12月17日 第43回障害者のためのふれあいコンサートを開催(12月)です。",
+      "source": "東京都福祉局 報道発表",
+      "sourceId": "tokyo",
+      "region": "県",
+      "pref": "東京都",
+      "bureau": null,
+      "tags": [
+        "障害福祉"
+      ],
+      "systems": [],
       "firstSeen": "2026-12-17"
     },
     {
@@ -1795,6 +1995,20 @@
       "tags": [],
       "systems": [],
       "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "第４回精神医療に関する地域医療構想検討ワーキンググループの開催について：開催案内",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78059.html",
+      "date": "2026-12-14",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-17"
     },
     {
       "title": "中央社会保険医療協議会の開催について（令和8年12月16日開催予定）",
