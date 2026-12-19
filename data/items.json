@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T01:00:01.717Z",
+  "updated": "2026-12-19T13:00:36.321Z",
   "sources": [
     {
       "id": "wamnet",
@@ -46,7 +46,7 @@
       "url": "https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
       "type": "rss",
       "count": 19,
-      "added": 7,
+      "added": 0,
       "ok": true
     },
     {
@@ -297,10 +297,9 @@
       "bureau": null,
       "url": "https://www.careplan-renkei-support.jp/info/index.html",
       "type": "page-list",
-      "count": 0,
+      "count": 40,
       "added": 0,
-      "ok": false,
-      "error": "HTTP 404"
+      "ok": true
     },
     {
       "id": "mhlw-koyou-josei",
