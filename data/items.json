@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T13:07:28.087Z",
+  "updated": "2026-12-21T00:53:59.351Z",
   "sources": [
     {
       "id": "wamnet",
@@ -21,8 +21,8 @@
       "bureau": null,
       "url": "https://www.mhlw.go.jp/stf/news.rdf",
       "type": "rss",
-      "count": 157,
-      "added": 0,
+      "count": 147,
+      "added": 2,
       "ok": true
     },
     {
@@ -45,8 +45,8 @@
       "bureau": null,
       "url": "https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
       "type": "rss",
-      "count": 19,
-      "added": 0,
+      "count": 18,
+      "added": 4,
       "ok": true
     },
     {
@@ -225,8 +225,8 @@
       "bureau": null,
       "url": "https://www.pref.aichi.jp/rss/10/list1.xml",
       "type": "rss",
-      "count": 1,
-      "added": 0,
+      "count": 2,
+      "added": 1,
       "ok": true
     },
     {
@@ -321,7 +321,7 @@
       "bureau": null,
       "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/zigyonushi/shienjigyou/03.html",
       "type": "page-list",
-      "count": 0,
+      "count": 1,
       "added": 0,
       "ok": true
     },
@@ -363,6 +363,113 @@
     }
   ],
   "items": [
+    {
+      "title": "第142回社会保障審議会介護保険部会の資料について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78207.html",
+      "date": "2026-12-21",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "訪問介護"
+      ],
+      "systems": [
+        "介護"
+      ],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "title": "採用情報（期間業務職員（大臣官房会計課）募集情報）",
+      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-daijinkanboukaikeika-kikangyoumu.html",
+      "date": "2026-12-21",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "title": "科学技術・イノベーション創出の活性化に関する法律の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=095260990&Mode=0",
+      "date": "2026-12-20",
+      "desc": "案の公示日：2026/12/21受付締切日時：2027/01/20 23:59カテゴリー：産業一般問合せ先（所管省庁・部局名等）：内閣府 科学技術・イノベーション推進事務局",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "title": "「ポリ塩化ビフェニル廃棄物の適正な処理の推進に関する特別措置法及び中間貯蔵・環境安全事業株式会社法の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令案」に対する御意見の募集（パブリック・コメント）について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=195260091&Mode=0",
+      "date": "2026-12-20",
+      "desc": "案の公示日：2026/12/21受付締切日時：2027/01/21 00:00カテゴリー：環境保全問合せ先（所管省庁・部局名等）：環境省環境再生・資源循環局 ポリ塩化ビフェニル廃棄物処理推進室（03-6457-9096） \"",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "title": "特定ガス消費機器の設置工事の監督に関する法律施行規則の一部を改正する省令（案）に関する意見公募",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320139&Mode=0",
+      "date": "2026-12-20",
+      "desc": "案の公示日：2026/12/21受付締切日時：2027/01/25 23:59カテゴリー：国民生活の安全・安心の確保問合せ先（所管省庁・部局名等）：経済産業省 大臣官房 産業保安・安全グループ ガス安全室",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "title": "厚生年金保険の保険給付及び保険料の納付の特例等に関する法律施行規則の一部を改正する省令案に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260311&Mode=0",
+      "date": "2026-12-20",
+      "desc": "案の公示日：2026/12/21受付締切日時：2027/01/20 10:00カテゴリー：社会保険問合せ先（所管省庁・部局名等）：厚生労働省年金局年金課",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "title": "「令和8年度愛知県社会福祉施設食材費高騰対策支援金（12月補正予算分）(介護・障害福祉区分）事務処理業務」の委託先を募集します",
+      "link": "https://www.pref.aichi.jp/soshiki/korei/bukka-bosyuu8.html",
+      "date": "2026-12-20",
+      "desc": "",
+      "source": "愛知県",
+      "sourceId": "aichi",
+      "region": "県",
+      "pref": "愛知県",
+      "bureau": null,
+      "tags": [],
+      "systems": [
+        "障害",
+        "補助金"
+      ],
+      "firstSeen": "2026-12-21"
+    },
     {
       "title": "令和９年度薬価改定について",
       "link": "https://www.mhlw.go.jp/stf/newpage_78127.html",
