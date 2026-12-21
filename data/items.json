@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T00:53:59.351Z",
+  "updated": "2026-12-21T16:44:07.903Z",
   "sources": [
     {
       "id": "wamnet",
@@ -10,7 +10,7 @@
       "url": "https://www.wam.go.jp/gyoseiShiryou/new_rss",
       "type": "rss",
       "count": 200,
-      "added": 0,
+      "added": 3,
       "ok": true
     },
     {
@@ -21,8 +21,8 @@
       "bureau": null,
       "url": "https://www.mhlw.go.jp/stf/news.rdf",
       "type": "rss",
-      "count": 147,
-      "added": 2,
+      "count": 164,
+      "added": 16,
       "ok": true
     },
     {
@@ -46,7 +46,7 @@
       "url": "https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
       "type": "rss",
       "count": 18,
-      "added": 4,
+      "added": 0,
       "ok": true
     },
     {
@@ -141,7 +141,7 @@
       "bureau": "近畿",
       "url": "https://kouseikyoku.mhlw.go.jp/kinki/news/news.xml",
       "type": "rss",
-      "count": 5,
+      "count": 4,
       "added": 0,
       "ok": true
     },
@@ -189,7 +189,7 @@
       "bureau": null,
       "url": "https://www.fukushi.metro.tokyo.lg.jp/index.html/-/asset_publisher/uvrx/rss",
       "type": "rss",
-      "count": 22,
+      "count": 0,
       "added": 0,
       "ok": true
     },
@@ -213,8 +213,8 @@
       "bureau": null,
       "url": "https://www.pref.osaka.lg.jp/shinchaku/shinchaku.xml",
       "type": "rss",
-      "count": 4,
-      "added": 0,
+      "count": 5,
+      "added": 1,
       "ok": true
     },
     {
@@ -226,7 +226,7 @@
       "url": "https://www.pref.aichi.jp/rss/10/list1.xml",
       "type": "rss",
       "count": 2,
-      "added": 1,
+      "added": 0,
       "ok": true
     },
     {
@@ -273,7 +273,7 @@
       "bureau": null,
       "url": "https://www.pref.chiba.lg.jp/homepage/shinchaku/shinchaku.xml",
       "type": "rss",
-      "count": 2,
+      "count": 1,
       "added": 0,
       "ok": true
     },
@@ -285,8 +285,8 @@
       "bureau": null,
       "url": "https://www.cfa.go.jp/news",
       "type": "page-list",
-      "count": 9,
-      "added": 0,
+      "count": 10,
+      "added": 4,
       "ok": true
     },
     {
@@ -297,9 +297,10 @@
       "bureau": null,
       "url": "https://www.careplan-renkei-support.jp/info/index.html",
       "type": "page-list",
-      "count": 40,
+      "count": 0,
       "added": 0,
-      "ok": true
+      "ok": false,
+      "error": "HTTP 404"
     },
     {
       "id": "mhlw-koyou-josei",
@@ -396,6 +397,262 @@
       "firstSeen": "2026-12-21"
     },
     {
+      "title": "上野厚生労働大臣 閣議後記者会見のお知らせ",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78238.html",
+      "date": "2026-12-21",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "title": "第３９回厚生科学審議会がん登録部会の開催について（オンライン開催）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78192.html",
+      "date": "2026-12-21",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "title": "第48回厚生科学審議会 臨床研究部会 開催案内",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78216.html",
+      "date": "2026-12-21",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "title": "第14回厚生科学審議会食品衛生監視部会 議事録",
+      "link": "https://www.mhlw.go.jp/stf/shingi/2024giji_00019.html",
+      "date": "2026-12-21",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "title": "日本ゲノム医療推進機構（GeMJ）においてデータ利活用サービス（プレ検索（簡易版・詳細版））を開始しました",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78150.html",
+      "date": "2026-12-21",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "title": "令和８年度輸入食品監視指導計画に基づく監視指導結果（中間報告）の公表",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78121.html",
+      "date": "2026-12-21",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "title": "第85回厚生科学審議会疾病対策部会臓器移植委員会 (Web会議) を開催します",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77807.html",
+      "date": "2026-12-21",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "title": "薬事審議会血液事業部会令和８年度第３回運営委員会（資料）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77418.html",
+      "date": "2026-12-21",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "title": "第219回労働政策審議会労働条件分科会（資料）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78210.html",
+      "date": "2026-12-21",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "title": "障害福祉分野のお仕事の世界",
+      "link": "https://www.mhlw.go.jp/shogaifukushi/",
+      "date": "2026-12-21",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "障害福祉"
+      ],
+      "systems": [
+        "障害"
+      ],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "title": "訟務官の募集について",
+      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-shoumukan.html",
+      "date": "2026-12-21",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "title": "労働政策審議会建議「人材開発分科会報告～労働市場のインフラとなるスキル情報を整備し、実践的な人材育成を加速～について」を公表します",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78110.html",
+      "date": "2026-12-21",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "title": "大阪ええまちプロジェクト「大交流会」の開催",
+      "link": "https://www.pref.osaka.lg.jp/hodo/fumin/o090090/prs_50959.html",
+      "date": "2026-12-21",
+      "desc": "いくつになっても誰もが住み慣れたその土地に心地よく暮らしつづけられる“ええまちづくり”に向けて、大阪府内で活動する地域団体が集い、活動の背景やポイントを共有",
+      "source": "大阪府",
+      "sourceId": "osaka",
+      "region": "県",
+      "pref": "大阪府",
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "title": "第9回特別養子縁組に関する支援の在り方に関する専門委員会の開催",
+      "link": "https://www.cfa.go.jp/press/e34f61dd-5075-4fb3-9c4d-7785d482caa7",
+      "date": "2026-12-21",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "title": "青少年インターネット環境の整備等に関する検討会（第75回）の開催案内",
+      "link": "https://www.cfa.go.jp/councils/internet-kaigi/1ea0f985",
+      "date": "2026-12-21",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "title": "障害者である職員の任免状況（令和8年6月1日現在）",
+      "link": "https://www.cfa.go.jp/about/shougaisha_ninmen",
+      "date": "2026-12-21",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "障害福祉"
+      ],
+      "systems": [],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "title": "第9回特別養子縁組に関する支援の在り方に関する専門委員会",
+      "link": "https://www.cfa.go.jp/councils/shingikai/shakai_katei/tokubetsu-yoshi/5ae252c6",
+      "date": "2026-12-21",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-21"
+    },
+    {
       "title": "科学技術・イノベーション創出の活性化に関する法律の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
       "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=095260990&Mode=0",
       "date": "2026-12-20",
@@ -468,6 +725,34 @@
         "障害",
         "補助金"
       ],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "title": "第77回難病対策委員会・第8回小児慢性特定疾病対策委員会(合同開催)（ペーパーレス）の開催について（令和8年12月25日開催予定）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23202&ct=070010030&from=rss",
+      "date": "2026-12-20",
+      "desc": "●主な議題（１）次世代医療基盤法における加工困難な医療等情報の利活用及び公的との連結解析について（報告）（２）障害基礎年...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "title": "第4回 精神医療に関する地域医療構想検討ワーキンググループ（令和8年12月24日開催予定）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23209&ct=070010010&from=rss",
+      "date": "2026-12-20",
+      "desc": "●主な議題精神医療に関する地域医療構想について （協議事項等、医療機関機能、各種報告）●オンライン配信下記のリンク先から...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
       "firstSeen": "2026-12-21"
     },
     {
@@ -848,6 +1133,34 @@
       "tags": [],
       "systems": [],
       "firstSeen": "2026-12-19"
+    },
+    {
+      "title": "第17回厚生科学審議会結核部会 議事録",
+      "link": "https://www.mhlw.go.jp/stf/shingi2/000246207_00003.html",
+      "date": "2026-12-18",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "title": "2026年 国連総会ハイレベルウィーク：国際保健関係の会合と成果",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78169.html",
+      "date": "2026-12-18",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-21"
     },
     {
       "title": "第１０回小児がん拠点病院等の指定に関する検討会（資料）",
@@ -1252,6 +1565,34 @@
       "firstSeen": "2026-12-19"
     },
     {
+      "title": "社会保障審議会生活保護基準部会報告書",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23205&ct=010010220&from=rss",
+      "date": "2026-12-17",
+      "desc": "●概略 社会保障審議会生活保護基準部会の報告書が取りまとめられましたので、概要と全文をリンクにてご案内いたします。※詳細...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "title": "第132回社会保障審議会医療部会の開催について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78163.html",
+      "date": "2026-12-17",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-21"
+    },
+    {
       "title": "人事労務マガジン 特集第251号 「令和8年度生涯現役地域づくり環境整備事業情報交換会」を開催",
       "link": "https://www.mhlw.go.jp/stf/newpage_78011.html",
       "date": "2026-12-16",
@@ -1648,6 +1989,20 @@
       "tags": [],
       "systems": [],
       "firstSeen": "2026-12-18"
+    },
+    {
+      "title": "「攻めの予防医療」の具体化に向けた関係団体との意見交換会 資料",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78137.html",
+      "date": "2026-12-16",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-21"
     },
     {
       "title": "「医療用医薬品の流通改善に関する懇談会」第43回会合の開催について",
