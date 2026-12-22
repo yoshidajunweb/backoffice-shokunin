@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T16:44:07.903Z",
+  "updated": "2026-12-22T02:59:30.901Z",
   "sources": [
     {
       "id": "wamnet",
@@ -10,7 +10,7 @@
       "url": "https://www.wam.go.jp/gyoseiShiryou/new_rss",
       "type": "rss",
       "count": 200,
-      "added": 3,
+      "added": 5,
       "ok": true
     },
     {
@@ -21,8 +21,8 @@
       "bureau": null,
       "url": "https://www.mhlw.go.jp/stf/news.rdf",
       "type": "rss",
-      "count": 164,
-      "added": 16,
+      "count": 150,
+      "added": 2,
       "ok": true
     },
     {
@@ -45,8 +45,8 @@
       "bureau": null,
       "url": "https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
       "type": "rss",
-      "count": 18,
-      "added": 0,
+      "count": 12,
+      "added": 3,
       "ok": true
     },
     {
@@ -189,7 +189,7 @@
       "bureau": null,
       "url": "https://www.fukushi.metro.tokyo.lg.jp/index.html/-/asset_publisher/uvrx/rss",
       "type": "rss",
-      "count": 0,
+      "count": 21,
       "added": 0,
       "ok": true
     },
@@ -214,7 +214,7 @@
       "url": "https://www.pref.osaka.lg.jp/shinchaku/shinchaku.xml",
       "type": "rss",
       "count": 5,
-      "added": 1,
+      "added": 0,
       "ok": true
     },
     {
@@ -225,7 +225,7 @@
       "bureau": null,
       "url": "https://www.pref.aichi.jp/rss/10/list1.xml",
       "type": "rss",
-      "count": 2,
+      "count": 1,
       "added": 0,
       "ok": true
     },
@@ -237,8 +237,8 @@
       "bureau": null,
       "url": "https://www.pref.fukuoka.lg.jp/rss/10/life3.xml",
       "type": "rss",
-      "count": 31,
-      "added": 0,
+      "count": 32,
+      "added": 1,
       "ok": true
     },
     {
@@ -285,8 +285,8 @@
       "bureau": null,
       "url": "https://www.cfa.go.jp/news",
       "type": "page-list",
-      "count": 10,
-      "added": 4,
+      "count": 9,
+      "added": 0,
       "ok": true
     },
     {
@@ -364,6 +364,20 @@
     }
   ],
   "items": [
+    {
+      "title": "医薬品医療機器等法に基づく行政処分について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78212.html",
+      "date": "2026-12-22",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-22"
+    },
     {
       "title": "第142回社会保障審議会介護保険部会の資料について",
       "link": "https://www.mhlw.go.jp/stf/newpage_78207.html",
@@ -653,6 +667,126 @@
       "firstSeen": "2026-12-21"
     },
     {
+      "title": "第132回 社会保障審議会医療部会の開催について（令和8年12月24日開催予定）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23210&ct=070010030&from=rss",
+      "date": "2026-12-21",
+      "desc": "●主な議題国家戦略特別区域法に基づく特例に係る今後の対応について医療法人制度の見直しについて医療法人の経営情報のデータベ...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "title": "第75回 青少年インターネット環境の整備等に関する検討会（令和8年12月23日開催予定）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23214&ct=070010010&from=rss",
+      "date": "2026-12-21",
+      "desc": "●主な議題議題 高校生最終報告※詳細は以下のリンクからご参照ください。青少年インターネット環境の整備等に関する検討会第回...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "title": "成年後見制度利用促進専門家会議（第三期成年後見制度利用促進基本計画に盛りこむべき事項（最終とりまとめ））について",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23213&ct=100100170&from=rss",
+      "date": "2026-12-21",
+      "desc": "●概略「成年後見制度利用促進専門家会議（第三期成年後見制度利用促進基本計画に盛りこむべき事項（最終とりまとめ））」が掲載...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "title": "第281回 社会保障審議会 介護給付費分科会（令和8年12月21日開催）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23212&ct=010010020&from=rss",
+      "date": "2026-12-21",
+      "desc": "●主な議題令和９年度介護報酬改定に向けて審議報告のとりまとめに向けて②※詳細は以下のリンクからご参照ください。（会議資料...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "訪問介護"
+      ],
+      "systems": [
+        "介護"
+      ],
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "title": "介護保険最新情報Vol.1561（PDF：1.2MB）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou-files/documents/2026/1222090441345/ksvol.1561.pdf?from=rss",
+      "date": "2026-12-21",
+      "desc": "...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "訪問介護"
+      ],
+      "systems": [
+        "介護"
+      ],
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "title": "第26回 医薬品等行政評価・監視委員会資料",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78225.html",
+      "date": "2026-12-21",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "title": "「最終保障提供責務に係るユニバーサルサービス制度の運用に関するガイドライン」（案）に対する意見募集",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210810&Mode=0",
+      "date": "2026-12-21",
+      "desc": "案の公示日：2026/12/22受付締切日時：2027/01/25 23:59カテゴリー：電気通信問合せ先（所管省庁・部局名等）：総務省総合通信基盤局電気通信事業部基盤整備促進課 電話：03-5253-5817",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "title": "携帯音声通信事業者による契約者等の本人確認等及び携帯音声通信役務の不正な利用の防止に関する法律施行規則及び電気通信事業法施行規則の一部を改正する省令案に対する意見募集",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210807&Mode=0",
+      "date": "2026-12-21",
+      "desc": "案の公示日：2026/12/22受付締切日時：2027/01/25 23:59カテゴリー：電気通信問合せ先（所管省庁・部局名等）：総務省総合通信基盤局電気通信事業部 利用環境課 TEL:03-5253-5487（直通）",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-22"
+    },
+    {
       "title": "科学技術・イノベーション創出の活性化に関する法律の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
       "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=095260990&Mode=0",
       "date": "2026-12-20",
@@ -754,6 +888,20 @@
       "tags": [],
       "systems": [],
       "firstSeen": "2026-12-21"
+    },
+    {
+      "title": "「財務諸表等の用語、様式及び作成方法に関する規則等の一部を改正する内閣府令（案）」等の公表について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=225026076&Mode=0",
+      "date": "2026-12-20",
+      "desc": "案の公示日：2026/12/21受付締切日時：2027/01/22 17:00カテゴリー：金融、保険問合せ先（所管省庁・部局名等）：金融庁 03-3506-6000（代表） 企画市場局企業開示課（内線：3691、2999）",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-22"
     },
     {
       "title": "令和９年度薬価改定について",
@@ -14182,6 +14330,22 @@
         "労務"
       ],
       "firstSeen": "2026-11-13"
+    },
+    {
+      "title": "令和８年度障がい者更生相談所業務概要（令和７年度実績）",
+      "link": "https://www.pref.fukuoka.lg.jp/contents/contents-8syokosogaiyo.html",
+      "date": "2026-11-04",
+      "desc": "",
+      "source": "福岡県（健康・福祉・子育て）",
+      "sourceId": "fukuoka",
+      "region": "県",
+      "pref": "福岡県",
+      "bureau": null,
+      "tags": [
+        "障害福祉"
+      ],
+      "systems": [],
+      "firstSeen": "2026-12-22"
     },
     {
       "title": "令和8年秋の叙勲受章者一覧",
