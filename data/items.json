@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T02:11:35.185Z",
+  "updated": "2026-12-24T14:43:22.710Z",
   "sources": [
     {
       "id": "wamnet",
@@ -10,7 +10,7 @@
       "url": "https://www.wam.go.jp/gyoseiShiryou/new_rss",
       "type": "rss",
       "count": 200,
-      "added": 7,
+      "added": 0,
       "ok": true
     },
     {
@@ -21,8 +21,8 @@
       "bureau": null,
       "url": "https://www.mhlw.go.jp/stf/news.rdf",
       "type": "rss",
-      "count": 161,
-      "added": 4,
+      "count": 174,
+      "added": 13,
       "ok": true
     },
     {
@@ -46,7 +46,7 @@
       "url": "https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
       "type": "rss",
       "count": 18,
-      "added": 6,
+      "added": 0,
       "ok": true
     },
     {
@@ -142,7 +142,7 @@
       "url": "https://kouseikyoku.mhlw.go.jp/kinki/news/news.xml",
       "type": "rss",
       "count": 5,
-      "added": 1,
+      "added": 0,
       "ok": true
     },
     {
@@ -201,8 +201,8 @@
       "bureau": null,
       "url": "https://www.pref.kanagawa.jp/prs/list.xml",
       "type": "rss",
-      "count": 7,
-      "added": 0,
+      "count": 9,
+      "added": 2,
       "ok": true
     },
     {
@@ -213,8 +213,8 @@
       "bureau": null,
       "url": "https://www.pref.osaka.lg.jp/shinchaku/shinchaku.xml",
       "type": "rss",
-      "count": 5,
-      "added": 0,
+      "count": 6,
+      "added": 1,
       "ok": true
     },
     {
@@ -238,7 +238,7 @@
       "url": "https://www.pref.fukuoka.lg.jp/rss/10/life3.xml",
       "type": "rss",
       "count": 33,
-      "added": 1,
+      "added": 0,
       "ok": true
     },
     {
@@ -262,7 +262,7 @@
       "url": "https://www.pref.chiba.lg.jp/koufuku/shinchaku.xml",
       "type": "rss",
       "count": 7,
-      "added": 0,
+      "added": 1,
       "ok": true
     },
     {
@@ -273,7 +273,7 @@
       "bureau": null,
       "url": "https://www.pref.chiba.lg.jp/homepage/shinchaku/shinchaku.xml",
       "type": "rss",
-      "count": 1,
+      "count": 2,
       "added": 0,
       "ok": true
     },
@@ -285,8 +285,8 @@
       "bureau": null,
       "url": "https://www.cfa.go.jp/news",
       "type": "page-list",
-      "count": 9,
-      "added": 2,
+      "count": 10,
+      "added": 5,
       "ok": true
     },
     {
@@ -445,6 +445,312 @@
     {
       "title": "令和8年度 こどもの未来応援基金 大臣感謝状贈呈式を開催しました",
       "link": "https://www.cfa.go.jp/policies/kodomonohinkon/kanshajo/r08-daijin",
+      "date": "2026-12-24",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "第１４回社会保障審議会年金記録訂正分科会資料",
+      "link": "https://www.mhlw.go.jp/stf/shingi2/newpage_00324.html",
+      "date": "2026-12-24",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "令和８年度地域医療介護総合確保基金（医療分）の第２回内示について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78309.html",
+      "date": "2026-12-24",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "第282回社会保障審議会介護給付費分科会（Web会議）を開催します",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78247.html",
+      "date": "2026-12-24",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "訪問介護"
+      ],
+      "systems": [
+        "介護"
+      ],
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "令和８年上半期雇用動向調査結果の概況",
+      "link": "https://www.mhlw.go.jp/toukei/itiran/roudou/koyou/doukou/27-1/index.html",
+      "date": "2026-12-24",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "令和８年労働組合基礎調査の概況",
+      "link": "https://www.mhlw.go.jp/toukei/itiran/roudou/roushi/kiso/26/index.html",
+      "date": "2026-12-24",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "令和７年度「高齢者虐待の防止、高齢者の養護者に対する支援等に関する法律」に基づく対応状況等に関する調査結果",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78135.html",
+      "date": "2026-12-24",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "訪問介護"
+      ],
+      "systems": [],
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "第７７回厚生科学審議会疾病対策部会難病対策委員会・第８回社会保障審議会小児慢性特定疾病対策部会小児慢性特定疾病対策委員会（合同開催）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77949.html",
+      "date": "2026-12-24",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "障害福祉"
+      ],
+      "systems": [],
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "OTC類似薬の保険給付見直し 特設サイト",
+      "link": "https://www.mhlw.go.jp/iryouhoken_otc/index.html",
+      "date": "2026-12-24",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "上野厚生労働大臣 閣議後記者会見のお知らせ",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78351.html",
+      "date": "2026-12-24",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "介護報酬・障害福祉報酬改定について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78346.html",
+      "date": "2026-12-24",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "訪問介護",
+        "障害福祉"
+      ],
+      "systems": [
+        "介護",
+        "障害"
+      ],
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "令和7年度における県内の障がい者虐待の状況について",
+      "link": "https://www.pref.kanagawa.jp/docs/yv4/prs/r1080975.html",
+      "date": "2026-12-24",
+      "desc": "障害者虐待の防止、障害者の養護者に対する支援等に関する法律（以下、「障害者虐待防止法」という。）に基づく通報等の状況を取りまとめましたので公表します。",
+      "source": "神奈川県",
+      "sourceId": "kanagawa",
+      "region": "県",
+      "pref": "神奈川県",
+      "bureau": null,
+      "tags": [
+        "障害福祉"
+      ],
+      "systems": [],
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "令和7年度における県内の高齢者虐待の状況について",
+      "link": "https://www.pref.kanagawa.jp/docs/u6s/r2371541.html",
+      "date": "2026-12-24",
+      "desc": "",
+      "source": "神奈川県",
+      "sourceId": "kanagawa",
+      "region": "県",
+      "pref": "神奈川県",
+      "bureau": null,
+      "tags": [
+        "訪問介護"
+      ],
+      "systems": [],
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "令和7年度府内市町村における障がい者虐待の対応状況等について",
+      "link": "https://www.pref.osaka.lg.jp/hodo/fumin/o090050/prs_51030.html",
+      "date": "2026-12-24",
+      "desc": "",
+      "source": "大阪府",
+      "sourceId": "osaka",
+      "region": "県",
+      "pref": "大阪府",
+      "bureau": null,
+      "tags": [
+        "障害福祉"
+      ],
+      "systems": [],
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "令和7年度における県内の高齢者虐待の対応状況について",
+      "link": "https://www.pref.chiba.lg.jp/koufuku/press/2026/taiou-r07.html",
+      "date": "",
+      "desc": "",
+      "source": "千葉県 高齢者福祉課",
+      "sourceId": "chiba-koufuku",
+      "region": "県",
+      "pref": "千葉県",
+      "bureau": null,
+      "tags": [
+        "訪問介護"
+      ],
+      "systems": [],
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "第14回日中韓少子高齢化セミナー",
+      "link": "https://www.cfa.go.jp/policies/international/spdap",
+      "date": "2026-12-24",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "採用情報：国立児童自立支援施設職員（心理療法士）の募集情報",
+      "link": "https://www.cfa.go.jp/musashino",
+      "date": "2026-12-24",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "「こどもの未来応援基金」感謝状を贈呈しました",
+      "link": "https://www.cfa.go.jp/press/3f6f9abd-949f-41d6-a4db-43d876cf160c",
+      "date": "2026-12-24",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "第3回 子ども・子育て支援金制度管理部会の開催",
+      "link": "https://www.cfa.go.jp/press/52de53ef-3e0d-4692-897b-defcb3e4532e",
+      "date": "2026-12-24",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [
+        "補助金"
+      ],
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "第2回こども・若者の自殺対策の推進に関するワーキンググループ",
+      "link": "https://www.cfa.go.jp/press/e5c29cf3-f9ad-4713-afa5-a78c0f34a99d",
       "date": "2026-12-24",
       "desc": "",
       "source": "こども家庭庁 新着・更新",
@@ -876,6 +1182,34 @@
       "sourceId": "fukuoka",
       "region": "県",
       "pref": "福岡県",
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "第132回社会保障審議会医療部会 資料",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78334.html",
+      "date": "2026-12-23",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "医師国家試験改善検討部会報告書について - (1)",
+      "link": "https://www.mhlw.go.jp/stf/shingi2/0000079679_00004.html",
+      "date": "2026-12-23",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
       "bureau": null,
       "tags": [],
       "systems": [],
@@ -2772,6 +3106,20 @@
       "tags": [],
       "systems": [],
       "firstSeen": "2026-12-21"
+    },
+    {
+      "title": "先進医療会議の開催について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78160.html",
+      "date": "2026-12-17",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-24"
     },
     {
       "title": "人事労務マガジン 特集第251号 「令和8年度生涯現役地域づくり環境整備事業情報交換会」を開催",
