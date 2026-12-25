@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T14:43:22.710Z",
+  "updated": "2026-12-25T02:06:55.879Z",
   "sources": [
     {
       "id": "wamnet",
@@ -10,7 +10,7 @@
       "url": "https://www.wam.go.jp/gyoseiShiryou/new_rss",
       "type": "rss",
       "count": 200,
-      "added": 0,
+      "added": 6,
       "ok": true
     },
     {
@@ -21,8 +21,8 @@
       "bureau": null,
       "url": "https://www.mhlw.go.jp/stf/news.rdf",
       "type": "rss",
-      "count": 174,
-      "added": 13,
+      "count": 167,
+      "added": 6,
       "ok": true
     },
     {
@@ -45,8 +45,8 @@
       "bureau": null,
       "url": "https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
       "type": "rss",
-      "count": 18,
-      "added": 0,
+      "count": 24,
+      "added": 11,
       "ok": true
     },
     {
@@ -202,7 +202,7 @@
       "url": "https://www.pref.kanagawa.jp/prs/list.xml",
       "type": "rss",
       "count": 9,
-      "added": 2,
+      "added": 0,
       "ok": true
     },
     {
@@ -214,7 +214,7 @@
       "url": "https://www.pref.osaka.lg.jp/shinchaku/shinchaku.xml",
       "type": "rss",
       "count": 6,
-      "added": 1,
+      "added": 0,
       "ok": true
     },
     {
@@ -225,8 +225,8 @@
       "bureau": null,
       "url": "https://www.pref.aichi.jp/rss/10/list1.xml",
       "type": "rss",
-      "count": 4,
-      "added": 0,
+      "count": 5,
+      "added": 1,
       "ok": true
     },
     {
@@ -237,7 +237,7 @@
       "bureau": null,
       "url": "https://www.pref.fukuoka.lg.jp/rss/10/life3.xml",
       "type": "rss",
-      "count": 33,
+      "count": 32,
       "added": 0,
       "ok": true
     },
@@ -262,7 +262,7 @@
       "url": "https://www.pref.chiba.lg.jp/koufuku/shinchaku.xml",
       "type": "rss",
       "count": 7,
-      "added": 1,
+      "added": 0,
       "ok": true
     },
     {
@@ -286,7 +286,7 @@
       "url": "https://www.cfa.go.jp/news",
       "type": "page-list",
       "count": 10,
-      "added": 5,
+      "added": 0,
       "ok": true
     },
     {
@@ -364,6 +364,110 @@
     }
   ],
   "items": [
+    {
+      "title": "令和９年度 厚生労働省機構・定員査定について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78322.html",
+      "date": "2026-12-25",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "令和９年度厚生労働省所管予算案関係",
+      "link": "https://www.mhlw.go.jp/wp/yosan/yosan/27syokanyosan/index.html",
+      "date": "2026-12-25",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "令和８年度厚生労働省第二次補正予算案の概要",
+      "link": "https://www.mhlw.go.jp/wp/yosan/yosan/26hosei/index.html",
+      "date": "2026-12-25",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "令和９年度厚生労働科学研究費補助金（食品の安全確保推進研究推進事業）の公募について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78355.html",
+      "date": "2026-12-25",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "令和9年度 厚生労働科学研究費補助金公募要項（1次）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78226.html",
+      "date": "2026-12-25",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "生活にお困りの方へ 年末年始（12/29～1/3）の相談連絡先についてお知らせします",
+      "link": "https://www.pref.aichi.jp/soshiki/chiikifukushi/nennmatunennsi2026.html",
+      "date": "2026-12-25",
+      "desc": "",
+      "source": "愛知県",
+      "sourceId": "aichi",
+      "region": "県",
+      "pref": "愛知県",
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
     {
       "title": "採用情報（非常勤職員（社会・援護局（援護行政））募集情報）",
       "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-syakai_engokyoku01-boueijimu.html",
@@ -761,6 +865,194 @@
       "tags": [],
       "systems": [],
       "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "第161回 先進医療会議（令和9年1月7日開催予定）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23229&ct=070010030&from=rss",
+      "date": "2026-12-24",
+      "desc": "●主な議題先進医療Ｂに係る新規技術の科学的評価等について新規技術（１月受理分）の先進医療Ａ又は先進医療Ｂへの振り分けにつ...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "第109回 厚生科学審議会 感染症部会（令和8年12月23日開催）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23234&ct=010020080&from=rss",
+      "date": "2026-12-24",
+      "desc": "●主な議題（１）戦略を踏まえた必要な支援・法制度等の在り方について（２）新型コロナウイルス感染症（）の罹患後症状について...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "第8回 社会保障審議会 小児慢性特定疾病対策部会 小児慢性特定疾病対策委員会（令和8年12月25日開催）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23233&ct=010010485&from=rss",
+      "date": "2026-12-24",
+      "desc": "●主な議題（１）次世代医療基盤法における加工困難な医療等情報の利活用及び公的との連結解析について（報告）（２）障害基礎年...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "第162回 社会保障審議会 障害者部会（令和8年12月21日開催）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23232&ct=010010090&from=rss",
+      "date": "2026-12-24",
+      "desc": "●主な議題（１）障害保健福祉施策の動向について（２）その他※詳細は以下のリンクからご参照ください。（会議資料）：社会保障...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "障害福祉"
+      ],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "介護保険最新情報Vol.1564（PDF：3.3MB）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou-files/documents/2026/1225090102498/ksvol.1564.pdf?from=rss",
+      "date": "2026-12-24",
+      "desc": "...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "訪問介護"
+      ],
+      "systems": [
+        "介護"
+      ],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "一般職業紹介状況(令和8年11月分)について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78177.html",
+      "date": "2026-12-24",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "「商標法第４条第１項第２号及び第３号の規定に基づく告示案」に対する意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=630300106&Mode=0",
+      "date": "2026-12-24",
+      "desc": "案の公示日：2026/12/25受付締切日時：2027/01/24 23:59カテゴリー：産業一般問合せ先（所管省庁・部局名等）：特許庁審査業務部商標課商標審査基準室電話番号：03-3581-1101（内線2807）",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "「知的財産推進計画2027」の策定に向けた意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=095261020&Mode=0",
+      "date": "2026-12-24",
+      "desc": "案の公示日：2026/12/25受付締切日時：2027/01/25 23:59カテゴリー：産業一般問合せ先（所管省庁・部局名等）：内閣府 知的財産戦略推進事務局 (総括担当) 電話番号：０３－３５８１－０３２４",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "国際電話の不適正利用対策に関する中間取りまとめ（案）についての意見募集",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210818&Mode=0",
+      "date": "2026-12-24",
+      "desc": "案の公示日：2026/12/25受付締切日時：2027/01/28 23:59カテゴリー：電気通信問合せ先（所管省庁・部局名等）：総務省総合通信基盤局電気通信事業部 利用環境課 TEL:03-5253-5847（直通）",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "経済施策を一体的に講ずることによる安全保障の確保の推進に関する法律施行令の一部を改正する政令案に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=095261030&Mode=0",
+      "date": "2026-12-24",
+      "desc": "案の公示日：2026/12/25受付締切日時：2027/01/23 23:59カテゴリー：国民生活の安全・安心の確保問合せ先（所管省庁・部局名等）：内閣府政策統括官（経済安全保障担当）",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "救済給付の現価に相当する額の算定方法の一部を改正する件（案）に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260329&Mode=0",
+      "date": "2026-12-24",
+      "desc": "案の公示日：2026/12/25受付締切日時：2027/01/24 23:59カテゴリー：厚生問合せ先（所管省庁・部局名等）：厚生労働省医薬局総務課医薬品副作用被害対策室 電話：０３－５２５３－１１１１（内線４２３０）",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "セグロウリミバエの緊急防除に関する省令及び告示の一部改正案についての意見・情報の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004456&Mode=0",
+      "date": "2026-12-24",
+      "desc": "案の公示日：2026/12/25受付締切日時：2027/01/23 23:59カテゴリー：農業問合せ先（所管省庁・部局名等）：農林水産省消費・安全局植物防疫課 電話：03-3502-8111（内線4564）",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "「農業協同組合法施行規則の一部を改正する省令案」、「農業協同組合法施行規程の全部を改正する告示案」及び「共済事業向けの総合的な監督指針」の一部改正（案）についての意見・情報の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004457&Mode=0",
+      "date": "2026-12-24",
+      "desc": "案の公示日：2026/12/25受付締切日時：2027/01/24 23:59カテゴリー：農業問合せ先（所管省庁・部局名等）：農林水産省経営局協同組織課 電話：03-3502-8111（内線5222）",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
     },
     {
       "title": "第７回がんゲノム医療中核拠点病院等の指定に関する検討会（資料）",
@@ -1214,6 +1506,78 @@
       "tags": [],
       "systems": [],
       "firstSeen": "2026-12-24"
+    },
+    {
+      "title": "第132回 社会保障審議会 医療部会（令和8年12月24日開催）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23231&ct=010010040&from=rss",
+      "date": "2026-12-23",
+      "desc": "●主な議題国家戦略特別区域法に基づく特例に係る今後の対応について医療法人制度の見直しについて医療法人の経営情報のデータベ...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "厚生労働大臣が定める現物給与の価額の一部を改正する件（案）に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260290&Mode=0",
+      "date": "2026-12-23",
+      "desc": "案の公示日：2026/12/24受付締切日時：2027/01/23 23:59カテゴリー：社会保険問合せ先（所管省庁・部局名等）：年金局事業管理課法令係",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "西日本旅客鉄道株式会社の鉄道事業の旅客運賃等の上限変更及び設定に係る認可申請に関する意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155260824&Mode=0",
+      "date": "2026-12-23",
+      "desc": "案の公示日：2026/12/24受付締切日時：2027/01/08 00:00カテゴリー：陸運問合せ先（所管省庁・部局名等）：国土交通省鉄道局鉄道事業課旅客輸送業務監理室 意見募集担当",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "「一級建築士試験制度の見直しに関する中間報告（案）」に対する意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155260733&Mode=0",
+      "date": "2026-12-23",
+      "desc": "案の公示日：2026/12/24受付締切日時：2027/01/23 09:30カテゴリー：建築、住宅問合せ先（所管省庁・部局名等）：国土交通省住宅局建築指導課",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "外国医師等が行う臨床修練等に係る医師法第十七条等の特例等に関する法律施行規則の一部を改正する省令について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260312&Mode=0",
+      "date": "2026-12-23",
+      "desc": "案の公示日：2026/12/24受付締切日時：2027/01/23 20:00カテゴリー：厚生問合せ先（所管省庁・部局名等）：厚生労働省医政局医事課 電話：03－3595－2196",
+      "source": "e-Gov パブコメ",
+      "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
     },
     {
       "title": "医薬品医療機器等法に基づく行政処分について",
