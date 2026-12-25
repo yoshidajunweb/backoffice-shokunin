@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T02:06:55.879Z",
+  "updated": "2026-12-25T14:36:21.198Z",
   "sources": [
     {
       "id": "wamnet",
@@ -10,7 +10,7 @@
       "url": "https://www.wam.go.jp/gyoseiShiryou/new_rss",
       "type": "rss",
       "count": 200,
-      "added": 6,
+      "added": 0,
       "ok": true
     },
     {
@@ -21,8 +21,8 @@
       "bureau": null,
       "url": "https://www.mhlw.go.jp/stf/news.rdf",
       "type": "rss",
-      "count": 167,
-      "added": 6,
+      "count": 189,
+      "added": 23,
       "ok": true
     },
     {
@@ -46,7 +46,7 @@
       "url": "https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
       "type": "rss",
       "count": 24,
-      "added": 11,
+      "added": 0,
       "ok": true
     },
     {
@@ -58,7 +58,7 @@
       "url": "https://kouseikyoku.mhlw.go.jp/kantoshinetsu/news/news.xml",
       "type": "rss",
       "count": 5,
-      "added": 0,
+      "added": 1,
       "ok": true
     },
     {
@@ -141,7 +141,7 @@
       "bureau": "近畿",
       "url": "https://kouseikyoku.mhlw.go.jp/kinki/news/news.xml",
       "type": "rss",
-      "count": 5,
+      "count": 4,
       "added": 0,
       "ok": true
     },
@@ -226,7 +226,7 @@
       "url": "https://www.pref.aichi.jp/rss/10/list1.xml",
       "type": "rss",
       "count": 5,
-      "added": 1,
+      "added": 0,
       "ok": true
     },
     {
@@ -273,7 +273,7 @@
       "bureau": null,
       "url": "https://www.pref.chiba.lg.jp/homepage/shinchaku/shinchaku.xml",
       "type": "rss",
-      "count": 2,
+      "count": 1,
       "added": 0,
       "ok": true
     },
@@ -286,7 +286,7 @@
       "url": "https://www.cfa.go.jp/news",
       "type": "page-list",
       "count": 10,
-      "added": 0,
+      "added": 6,
       "ok": true
     },
     {
@@ -463,6 +463,424 @@
       "sourceId": "aichi",
       "region": "県",
       "pref": "愛知県",
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "マイナポータルの一部機能の停止に伴う厚生労働省関係の手続等について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78404.html",
+      "date": "2026-12-25",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "がん検診ポータルサイトを新設しました",
+      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000059490.html",
+      "date": "2026-12-25",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "職業紹介事業における職種別手数料、離職状況について",
+      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/newpage_68032.html",
+      "date": "2026-12-25",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "令和８年度（令和７年度からの繰越分）医療施設等施設整備費補助金の交付額について（５回目内示）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78369.html",
+      "date": "2026-12-25",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [
+        "補助金"
+      ],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "令和８年度（令和７年度からの繰越分）医療提供体制施設整備交付金（３次募集）の交付額の内示について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78362.html",
+      "date": "2026-12-25",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [
+        "補助金"
+      ],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "介護職員数の推移の更新（令和７年分）について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78204.html",
+      "date": "2026-12-25",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "MCM戦略を踏まえた必要な支援・法制度等の在り方について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_20261225.html",
+      "date": "2026-12-25",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "2025年度「家庭用品に係る健康被害の年次とりまとめ報告」を公表します",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78350.html",
+      "date": "2026-12-25",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "家庭用冷蔵庫の部品の自主回収のお知らせ（第２報）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78339.html",
+      "date": "2026-12-25",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "医療施設動態調査（令和8(2026)年10月末概数）",
+      "link": "https://www.mhlw.go.jp/toukei/saikin/hw/iryosd/m26/is2610.html",
+      "date": "2026-12-25",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "最近の調剤医療費（電算処理分）の動向 令和8年度8月号",
+      "link": "https://www.mhlw.go.jp/topics/medias/c-med/2026/08/",
+      "date": "2026-12-25",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "最近の歯科医療費（電算処理分）の動向 令和8年度8月号",
+      "link": "https://www.mhlw.go.jp/topics/medias/shika_iryou/2026/08/",
+      "date": "2026-12-25",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "最近の医科医療費（電算処理分）の動向 令和8年度8月号",
+      "link": "https://www.mhlw.go.jp/topics/medias/ika_iryou/2026/08/",
+      "date": "2026-12-25",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [
+        "医療"
+      ],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "最近の医療費の動向-MEDIAS-令和8年度8月号",
+      "link": "https://www.mhlw.go.jp/topics/medias/month/26/08.html",
+      "date": "2026-12-25",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "第45回労働政策審議会労働政策基本部会を開催します",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78262.html",
+      "date": "2026-12-25",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "「キャリアコンサルタント講習の見直しに関する報告書」を公表します",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78244.html",
+      "date": "2026-12-25",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "「長生炭鉱における潜水・発掘調査の安全性に係る報告書」について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78219.html",
+      "date": "2026-12-25",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "建設業の人材確保・育成に向けた取組を進めていきます～厚生労働省・国土交通省の令和９年度予算案の概要～",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78157.html",
+      "date": "2026-12-25",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "第１回医師手当事業に関するワーキンググループ",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78075.html",
+      "date": "2026-12-25",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "令和７（2025）年介護サービス施設・事業所調査の概況",
+      "link": "https://www.mhlw.go.jp/toukei/saikin/hw/kaigo/service25/index.html",
+      "date": "2026-12-25",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "訪問介護"
+      ],
+      "systems": [
+        "介護"
+      ],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "令和９年度厚生労働省関係税制改正について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78365.html",
+      "date": "2026-12-25",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "労務・社保"
+      ],
+      "systems": [
+        "労務"
+      ],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "酸素の購入価格の届出",
+      "link": "https://kouseikyoku.mhlw.go.jp/kantoshinetsu/shinsei/shido_kansa/sanso_konyu/index.html",
+      "date": "2026-12-25",
+      "desc": "",
+      "source": "関東信越厚生局",
+      "sourceId": "kanto",
+      "region": "厚生局",
+      "pref": null,
+      "bureau": "関東信越",
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "中司大臣記者会見（令和8年12月25日）",
+      "link": "https://www.cfa.go.jp/speech/9f733fa4",
+      "date": "2026-12-25",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "令和8年度「こどもに係る医療費の助成についての調査」",
+      "link": "https://www.cfa.go.jp/press/6a3640b5-0e50-4fca-a4e9-7a5f0c9dcb5c",
+      "date": "2026-12-25",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "保育士試験の実施及び保育士の登録に関する手数料の 標準額の改定",
+      "link": "https://www.cfa.go.jp/press/d688e136-c863-4e4e-bc2c-fe428d2737d4",
+      "date": "2026-12-25",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "第3回こども・若者の自殺対策の推進に関するワーキンググループ",
+      "link": "https://www.cfa.go.jp/press/008547e8-a45e-48bb-94ce-679fff8fd59c",
+      "date": "2026-12-25",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "令和8年度「こどもに係る医療費の助成についての調査」の結果",
+      "link": "https://www.cfa.go.jp/policies/boshihoken/kodomoiryouhityousa-r8",
+      "date": "2026-12-25",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "採用情報：障害者採用の募集情報",
+      "link": "https://www.cfa.go.jp/recruitment/shougai",
+      "date": "2026-12-25",
+      "desc": "",
+      "source": "こども家庭庁 新着・更新",
+      "sourceId": "cfa",
+      "region": "国",
+      "pref": null,
       "bureau": null,
       "tags": [],
       "systems": [],
@@ -1572,6 +1990,34 @@
       "desc": "案の公示日：2026/12/24受付締切日時：2027/01/23 20:00カテゴリー：厚生問合せ先（所管省庁・部局名等）：厚生労働省医政局医事課 電話：03－3595－2196",
       "source": "e-Gov パブコメ",
       "sourceId": "egov-pc",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "UHCハイレベルフォーラム2025",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78317.html",
+      "date": "2026-12-23",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "title": "UHCハイレベルフォーラム2026",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78315.html",
+      "date": "2026-12-23",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
       "region": "国",
       "pref": null,
       "bureau": null,
