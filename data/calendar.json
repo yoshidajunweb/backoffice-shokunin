@@ -35,8 +35,8 @@
       "note": "令和8年度は訪問看護ステーション1施設あたり228,000円。次年度の募集は県の案内で確認", "source": { "name": "茨城県 医療機関等における賃上げ・物価上昇支援事業", "url": "https://www.pref.ibaraki.jp/hokenfukushi/iryo/isei/20260225.html" } },
     { "id": "04-kaigo-kaitei", "month": 6, "year": 2027, "asof": "2026年12月24日", "when": "2027年6月等", "title": "介護報酬改定（次回）", "for": ["訪問看護", "訪問介護"], "systems": ["介護"], "scope": "全国", "kind": "改定", "to": "",
       "note": "厚生労働省の2026年12月24日公表資料では令和9年6月等施行。サービス・項目ごとの施行日や届出の要否・期限は、今後の告示・通知や指定権者の案内で確認", "source": { "name": "厚生労働省 介護報酬・障害福祉報酬改定について", "url": "https://www.mhlw.go.jp/content/12306000/001785839.pdf" } },
-    { "id": "04-shogai-kaitei", "month": 4, "year": 2027, "when": "2027年4月", "title": "障害福祉サービス等報酬改定（次回）", "for": ["障害福祉"], "systems": ["障害"], "scope": "全国", "kind": "改定", "to": "",
-      "note": "3年ごと（令和6年度改定の次）。令和8年度にも一部改定あり", "source": { "name": "厚生労働省 障害福祉サービス等報酬改定", "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000202214_00013.html" } },
+    { "id": "04-shogai-kaitei", "month": 6, "year": 2027, "asof": "2026年12月24日", "when": "2027年6月等", "title": "障害福祉サービス等報酬改定（次回）", "for": ["障害福祉"], "systems": ["障害"], "scope": "全国", "kind": "改定", "to": "",
+      "note": "厚生労働省の2026年12月24日公表資料では令和9年6月等施行。サービス・項目ごとの施行日や届出の要否・期限は、今後の告示・通知や指定権者の案内で確認", "source": { "name": "厚生労働省 介護報酬・障害福祉報酬改定について", "url": "https://www.mhlw.go.jp/content/12306000/001785839.pdf" } },
     { "id": "04-shinryo-kaitei", "month": 4, "year": 2028, "when": "2028年4月", "title": "診療報酬改定（次回）", "for": ["訪問看護"], "systems": ["医療"], "scope": "全国", "kind": "改定", "to": "",
       "note": "2年ごと（令和8年度改定の次）。施設基準の再届出が要る", "source": { "name": "厚生労働省 令和8年度診療報酬改定について", "url": "https://www.mhlw.go.jp/stf/newpage_67729.html" } },
 
