@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T14:18:51.457Z",
+  "updated": "2026-12-28T01:55:47.507Z",
   "sources": [
     {
       "id": "wamnet",
@@ -10,7 +10,7 @@
       "url": "https://www.wam.go.jp/gyoseiShiryou/new_rss",
       "type": "rss",
       "count": 200,
-      "added": 0,
+      "added": 6,
       "ok": true
     },
     {
@@ -21,7 +21,7 @@
       "bureau": null,
       "url": "https://www.mhlw.go.jp/stf/news.rdf",
       "type": "rss",
-      "count": 189,
+      "count": 180,
       "added": 0,
       "ok": true
     },
@@ -141,7 +141,7 @@
       "bureau": "近畿",
       "url": "https://kouseikyoku.mhlw.go.jp/kinki/news/news.xml",
       "type": "rss",
-      "count": 4,
+      "count": 5,
       "added": 0,
       "ok": true
     },
@@ -225,7 +225,7 @@
       "bureau": null,
       "url": "https://www.pref.aichi.jp/rss/10/list1.xml",
       "type": "rss",
-      "count": 5,
+      "count": 4,
       "added": 0,
       "ok": true
     },
@@ -238,7 +238,7 @@
       "url": "https://www.pref.fukuoka.lg.jp/rss/10/life3.xml",
       "type": "rss",
       "count": 33,
-      "added": 0,
+      "added": 1,
       "ok": true
     },
     {
@@ -322,7 +322,7 @@
       "bureau": null,
       "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/zigyonushi/shienjigyou/03.html",
       "type": "page-list",
-      "count": 1,
+      "count": 0,
       "added": 0,
       "ok": true
     },
@@ -364,6 +364,116 @@
     }
   ],
   "items": [
+    {
+      "title": "令和８年度高次脳機能障がい講演会を開催します",
+      "link": "https://www.pref.fukuoka.lg.jp/contents/koujinou-kouenkai2026.html",
+      "date": "2026-12-28",
+      "desc": "",
+      "source": "福岡県（健康・福祉・子育て）",
+      "sourceId": "fukuoka",
+      "region": "県",
+      "pref": "福岡県",
+      "bureau": null,
+      "tags": [
+        "障害福祉"
+      ],
+      "systems": [],
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "title": "第25回 全世代型社会保障構築会議（令和8年12月25日開催）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23235&ct=100100140&from=rss",
+      "date": "2026-12-27",
+      "desc": "●主な議題歳以上の高齢者の医療費窓口負担割合の見直しに関する改革工程表（案）について（報告）※詳細は以下のリンクからご参...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "title": "インフルエンザ最新情報（令和8年12月25日更新）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23240&ct=030100310&from=rss",
+      "date": "2026-12-27",
+      "desc": "●概略国立感染症研究所が発表するインフルエンザ流行レベルマップの最新情報を掲載しています。●概略国立感染症研究所へ移動イ...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "title": "第77回厚生科学審議会疾病対策部会 難病対策委員会・第8回社会保障審議会小児慢性特定疾病対策部会小児慢性特定疾病対策委員会（合同開催）（令和8年12月25日開催）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23239&ct=010020250&from=rss",
+      "date": "2026-12-27",
+      "desc": "●主な議題（１）次世代医療基盤法における加工困難な医療等情報の利活用及び公的との連結解析について（報告）（２）障害基礎年...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "障害福祉"
+      ],
+      "systems": [],
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "title": "第282回 社会保障審議会 介護給付費分科会（令和8年12月25日開催）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23238&ct=010010020&from=rss",
+      "date": "2026-12-27",
+      "desc": "●主な議題令和９年度予算に関する「大臣折衝事項」について（報告）※詳細は以下のリンクからご参照ください。（会議資料）：第...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "訪問介護"
+      ],
+      "systems": [
+        "介護"
+      ],
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "title": "第14回 全世代型社会保障構築本部（令和8年12月25日開催）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou/detail?gno=23237&ct=100100155&from=rss",
+      "date": "2026-12-27",
+      "desc": "●主な議題歳以上の高齢者の医療費窓口負担割合の見直しに関する改革工程表について（決定）※詳細は以下のリンクからご参照くだ...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "title": "介護保険最新情報Vol.1565（PDF：3.1MB）",
+      "link": "https://www.wam.go.jp/gyoseiShiryou-files/documents/2026/1228090400596/ksvol.1565.pdf?from=rss",
+      "date": "2026-12-27",
+      "desc": "...全文を読む",
+      "source": "WAM NET 行政情報",
+      "sourceId": "wamnet",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [
+        "訪問介護"
+      ],
+      "systems": [
+        "介護"
+      ],
+      "firstSeen": "2026-12-28"
+    },
     {
       "title": "令和９年度 厚生労働省機構・定員査定について",
       "link": "https://www.mhlw.go.jp/stf/newpage_78322.html",
