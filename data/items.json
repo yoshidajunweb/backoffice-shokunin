@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T01:55:47.507Z",
+  "updated": "2026-12-28T11:43:30.351Z",
   "sources": [
     {
       "id": "wamnet",
@@ -10,7 +10,7 @@
       "url": "https://www.wam.go.jp/gyoseiShiryou/new_rss",
       "type": "rss",
       "count": 200,
-      "added": 6,
+      "added": 0,
       "ok": true
     },
     {
@@ -21,8 +21,8 @@
       "bureau": null,
       "url": "https://www.mhlw.go.jp/stf/news.rdf",
       "type": "rss",
-      "count": 180,
-      "added": 0,
+      "count": 187,
+      "added": 4,
       "ok": true
     },
     {
@@ -45,9 +45,10 @@
       "bureau": null,
       "url": "https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
       "type": "rss",
-      "count": 32,
+      "count": 0,
       "added": 0,
-      "ok": true
+      "ok": false,
+      "error": "HTTP 403"
     },
     {
       "id": "kanto",
@@ -237,8 +238,8 @@
       "bureau": null,
       "url": "https://www.pref.fukuoka.lg.jp/rss/10/life3.xml",
       "type": "rss",
-      "count": 33,
-      "added": 1,
+      "count": 34,
+      "added": 0,
       "ok": true
     },
     {
@@ -378,6 +379,64 @@
         "障害福祉"
       ],
       "systems": [],
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "title": "第９回 医療扶助・健康管理支援等に関する検討会 議事録",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78407.html",
+      "date": "2026-12-28",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "title": "医療費の地域差分析",
+      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/database/iryomap/index.html",
+      "date": "2026-12-28",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "title": "第４８回がん検診のあり方に関する検討会（議事要旨）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78424.html",
+      "date": "2026-12-28",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [],
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "title": "採用情報（非常勤職員（労働基準局）募集情報）",
+      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-roudoukijunkyoku.html",
+      "date": "2026-12-28",
+      "desc": "",
+      "source": "厚生労働省 新着情報",
+      "sourceId": "mhlw",
+      "region": "国",
+      "pref": null,
+      "bureau": null,
+      "tags": [],
+      "systems": [
+        "労務"
+      ],
       "firstSeen": "2026-12-28"
     },
     {
