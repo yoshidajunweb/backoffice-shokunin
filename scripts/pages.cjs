@@ -190,7 +190,7 @@ ${it.flag ? `<div class="box act"><h2><span class="kicker">要対応</span>${esc
   <p class="src">対象：${esc(it.flag.for.join('・'))}／${esc(it.flag.scope)}</p></div>` : ''}
 ${it.desc ? `<p>${esc(it.desc.replace(/…全文を読む$/, ''))}</p>` : ''}
 <p><a class="btn" href="${esc(it.link)}" target="_blank" rel="noopener">一次情報を見る（${esc(it.source)}）</a></p>
-${relatedEvents(it.tabs).length ? `<h2 class="sec">関係する締切・義務</h2><ul class="rel">${relatedEvents(it.tabs).map((ev) => `<li><span class="when">${esc(ev.when.slice(0, 14))}</span><a href="../cal/${esc(ev.pageId)}.html">${esc(ev.title)}</a></li>`).join('')}</ul>` : ''}
+${relatedEvents(it.tabs).length ? `<h2 class="sec">関係する締切・義務</h2>${(it.id === 'fd336a72fb' || it.id === '239af14b2e') ? '<p>2026年12月24日公表の厚生労働省資料では、令和9年度介護報酬改定は2027年6月等施行。サービス・項目ごとの施行日や届出の要否・期限は今後の告示・通知や指定権者の案内をご確認ください。以下は一般的な関連項目であり、今回の改定に伴う一律の届出期限を示すものではありません。</p>' : ''}<ul class="rel">${relatedEvents(it.tabs).map((ev) => `<li><span class="when">${esc(ev.when.slice(0, 14))}</span><a href="../cal/${esc(ev.pageId)}.html">${esc(ev.title)}</a></li>`).join('')}</ul>` : ''}
 ${relatedItems(it.tabs, it.id).length ? `<h2 class="sec">同じ種別の最近の更新</h2><ul class="rel">${relatedItems(it.tabs, it.id).map((r) => `<li><span class="when">${esc(r.date)}</span><a href="${esc(r.id)}.html">${esc(r.title)}</a></li>`).join('')}</ul>` : ''}`;
   fs.writeFileSync(path.join(SITE, 'n', `${it.id}.html`), shell({ title: it.title, description: lead.slice(0, 150), canonical: url, body, breadcrumb: it.tabs.filter((t) => t !== '未分類')[0] || '更新', jsonld }));
   nItems++;
@@ -208,14 +208,14 @@ for (const ev of events) {
     headline: ev.title, inLanguage: 'ja', description: lead, about: ev.for,
     publisher: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL || undefined },
     citation: { '@type': 'CreativeWork', name: ev.source.name, url: ev.source.url },
-    dateModified: CAL.asof, ...(url ? { mainEntityOfPage: url } : {}),
+    dateModified: ev.asof || CAL.asof, ...(url ? { mainEntityOfPage: url } : {}),
   };
   const body = `
 <h1>${esc(ev.title)}</h1>
 <p class="lead"><b>${esc(lead)}</b></p>
 <div class="meta"><span class="chip">${esc(ev.kind)}</span><span>${esc(label)}</span>${sysChips(ev.systems)}${tagChips(ev.for)}${ev.scope !== '全国' ? `<span class="chip">${esc(ev.scope)}</span>` : ''}</div>
 <div class="box"><h2>いつ</h2><p><b>${esc(ev.when)}</b>${ev.to ? `　提出先：${esc(ev.to)}` : ''}</p>${ev.note ? `<p>${esc(ev.note)}</p>` : ''}
-<p class="src">出所：<a href="${esc(ev.source.url)}" target="_blank" rel="noopener">${esc(ev.source.name)}</a>（${esc(CAL.asof)}時点）</p></div>
+<p class="src">出所：<a href="${esc(ev.source.url)}" target="_blank" rel="noopener">${esc(ev.source.name)}</a>（${esc(ev.asof || CAL.asof)}時点）</p></div>
 ${rel.length ? `<h2 class="sec">関係する最近の更新</h2><ul class="rel">${rel.map((r) => `<li><span class="when">${esc(r.date)}</span><a href="../n/${esc(r.id)}.html">${esc(r.title)}</a></li>`).join('')}</ul>` : ''}`;
   fs.writeFileSync(path.join(SITE, 'cal', `${ev.pageId}.html`), shell({ title: ev.title, description: lead.slice(0, 150), canonical: url, body, breadcrumb: '年間カレンダー', jsonld }));
 }
