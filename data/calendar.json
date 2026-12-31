@@ -46,7 +46,7 @@
     { "id": "06-roho", "month": 6, "when": "6月1日〜7月10日", "title": "労働保険の年度更新", "for": ["労務・社保"], "systems": ["労務"], "scope": "全国", "kind": "提出", "to": "労働局・労基署",
       "note": "前年度の確定保険料と今年度の概算保険料を申告・納付", "source": { "name": "労働局 令和8年度労働保険年度更新のお知らせ", "url": "https://jsite.mhlw.go.jp/aichi-roudoukyoku/hourei_seido_tetsuzuki/roudou_hoken/nendokousin.html" } },
     { "id": "06-keiei", "month": 6, "when": "会計年度終了後3か月以内（3月決算なら6月末）", "title": "介護サービス事業者 経営情報の報告", "for": ["訪問看護", "訪問介護"], "systems": ["介護"], "scope": "全国", "kind": "提出", "to": "都道府県（介護経営DB）",
-      "note": "令和6年4月創設、原則すべての介護サービス事業者に義務", "source": { "name": "厚生労働省 介護サービス事業者の経営情報の調査及び分析等", "url": "https://www.mhlw.go.jp/stf/tyousa-bunseki.html" } },
+      "note": "令和6年4月創設、原則すべての介護サービス事業者に義務。2026年12月31日確認：介護経営DBは臨時メンテナンス中。2025年3月〜2026年2月に会計年度が終了した分（旧期限2026年12月31日）は期限延長となり、新期限は未発表。2026年3月〜12月終了分は公表済みの経過措置では2027年3月31日。最新の取扱いは厚生労働省の案内を確認。", "asof": "2026-12-31", "source": { "name": "厚生労働省 介護サービス事業者の経営情報の調査及び分析等", "url": "https://www.mhlw.go.jp/stf/tyousa-bunseki.html" } },
 
     { "id": "07-santei", "month": 7, "when": "7月1日〜7月10日", "title": "算定基礎届（社会保険の定時決定）", "for": ["労務・社保"], "systems": ["労務"], "scope": "全国", "kind": "提出", "to": "年金事務所",
       "note": "4〜6月の報酬で9月からの標準報酬月額が決まる", "source": { "name": "日本年金機構 定時決定（算定基礎届）", "url": "https://www.nenkin.go.jp/service/kounen/hokenryo/hoshu/20121017.html" } },
